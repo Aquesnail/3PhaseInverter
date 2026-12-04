@@ -12,6 +12,9 @@ _restore_backup_*/
 *.kicad_prl
 fp-info-cache
 
+# 脚本 / 工具日志（不入库）
+*.log
+
 # ===================== Software (STM32 / CubeMX / CMake) =====================
 # 构建中间产物
 Software/**/build/
