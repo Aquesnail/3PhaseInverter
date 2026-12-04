@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "JLCImport") (type "KiCad") (uri "${KIPRJMOD}/JLCImport.kicad_sym") (options "") (descr ""))
+	(lib (name "New_Library_0") (type "KiCad") (uri "C:/Users/16879/Documents/temp/New_Library_0.kicad_sym") (options "") (descr ""))
+)
