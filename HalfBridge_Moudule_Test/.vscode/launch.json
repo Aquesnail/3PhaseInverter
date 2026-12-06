@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // 编译 -> 烧录 -> 停在 main（F5 一键）
+      "name": "J-Link: 调试 Test1 (Debug)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "jlink",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Debug/Test1.elf",
+      "device": "STM32G474CB",
+      "interface": "swd",
+      "serialNumber": "",
+      "serverpath": "G:/Environment/JLink_V956/JLinkGDBServerCL.exe",
+      "gdbPath": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+      "armToolchainPath": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin",
+      "svdFile": "${workspaceFolder}/STM32G474.svd",
+      "runToEntryPoint": "main",
+      "preLaunchTask": "2 编译: Debug",
+      "showDevDebugOutput": "none"
+    },
+    {
+      // 板上已在跑，只想挂上去看变量
+      "name": "J-Link: 附加到正在运行的目标",
+      "type": "cortex-debug",
+      "request": "attach",
+      "servertype": "jlink",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Debug/Test1.elf",
+      "device": "STM32G474CB",
+      "interface": "swd",
+      "serverpath": "G:/Environment/JLink_V956/JLinkGDBServerCL.exe",
+      "gdbPath": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+      "armToolchainPath": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin",
+      "svdFile": "${workspaceFolder}/STM32G474.svd",
+      "showDevDebugOutput": "none"
+    }
+  ]
+}

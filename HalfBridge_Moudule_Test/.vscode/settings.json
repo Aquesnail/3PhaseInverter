@@ -1,0 +1,117 @@
+{
+  // ===========================================================================
+  //  STM32G474 (HalfBridge_Moudule_Test) —— VSCode 工作区配置
+  //  工具链统一来自 G:\Environment（可用 `G:\Environment\setup-env.cmd` 在
+  //  外部终端里手动加载同一套环境）。
+  // ===========================================================================
+
+  // ---------------------------------------------------------------------------
+  // C/C++ 语言服务：clangd 独占（cpptools 的 IntelliSense 已禁用）
+  // ---------------------------------------------------------------------------
+  "clangd.path": "G:\\Environment\\clangd-windows-22.1.6\\clangd_22.1.6\\bin\\clangd.exe",
+  "clangd.arguments": [
+    // 编译数据库由 CMake 生成到 build/Debug（相对路径基于工作区根目录）
+    "--compile-commands-dir=build/Debug",
+    // 允许 clangd 向 arm-none-eabi-gcc 询问内建宏 / 系统头文件路径
+    "--query-driver=G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-*",
+    "--background-index",
+    "--background-index-priority=low",
+    "--pch-storage=memory",
+    "--completion-style=detailed",
+    "--header-insertion=never",
+    "--function-arg-placeholders=false",
+    "--log=error",
+    "--j=4"
+  ],
+  // 没有 compile_commands 条目的文件（新增/未入 CMakeLists）用这套参数兜底
+  "clangd.fallbackFlags": [
+    "-std=gnu11",
+    "-mcpu=cortex-m4",
+    "-mfpu=fpv4-sp-d16",
+    "-mfloat-abi=hard",
+    "-mthumb",
+    "-DUSE_HAL_DRIVER",
+    "-DSTM32G474xx",
+    "-isystem${workspaceFolder}/Drivers/CMSIS/Include",
+    "-isystem${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32G4xx/Include",
+    "-I${workspaceFolder}/Core/Inc",
+    "-I${workspaceFolder}/Drivers/STM32G4xx_HAL_Driver/Inc",
+    "-I${workspaceFolder}/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy",
+    "-I${workspaceFolder}/Drivers/CMSIS/Include"
+  ],
+  "clangd.onConfigChanged": "restart",
+  "clangd.checkUpdates": false,
+  "clangd.detectExtensionConflicts": true,
+
+  // 关掉 cpptools 的 IntelliSense / 自动补全，避免与 clangd 重复告警
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.autocomplete": "disabled",
+  "C_Cpp.errorSquiggles": "disabled",
+
+  // ---------------------------------------------------------------------------
+  // CMake Tools
+  // 工具链已在用户/系统 PATH 上，不需要再注入环境变量
+  // ---------------------------------------------------------------------------
+  "cmake.useCMakePresets": "always",
+  "cmake.configurePreset": "Debug",
+  "cmake.buildPreset": "Debug",
+  "cmake.configureOnOpen": false,
+  "cmake.exportCompileCommandsFile": true,
+  "cmake.generator": "Ninja",
+  "cmake.cmakePath": "D:/Program Files/Cmake3.31.6/bin/cmake.exe",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+  // ---------------------------------------------------------------------------
+  // 状态栏一键按钮（依赖扩展 spencerwmiles.vscode-task-buttons）
+  // 按钮的 "task" 必须与 tasks.json 里的 "label" 完全一致
+  // ---------------------------------------------------------------------------
+  "VsCodeTaskButtons.showCounter": false,
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "$(tools) 编译",
+      "task": "2 编译: Debug",
+      "alignment": "left",
+      "tooltip": "cmake --build --preset Debug（Ctrl+Shift+B 同效）"
+    },
+    {
+      "label": "$(zap) 烧录",
+      "task": "4 烧录: J-Link (Debug ELF)",
+      "alignment": "left",
+      "tooltip": "先编译，再用 J-Link 烧录 Test1.elf 并复位运行"
+    },
+    {
+      "label": "$(trash) 擦除",
+      "task": "5 擦除: J-Link 全片擦除",
+      "alignment": "right",
+      "tooltip": "J-Link 全片擦除"
+    },
+    {
+      "label": "$(debug-restart) 复位",
+      "task": "6 复位运行: J-Link",
+      "alignment": "right",
+      "tooltip": "J-Link 复位并运行"
+    }
+  ],
+
+  // ---------------------------------------------------------------------------
+  // 杂项
+  // ---------------------------------------------------------------------------
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": false,
+  "files.watcherExclude": {
+    "**/build/**": true,
+    "**/Drivers/**": true,
+    "**/.cache/**": true
+  },
+  "search.exclude": {
+    "**/build": true,
+    "**/Drivers": true,
+    "**/.cache": true
+  },
+  "editor.formatOnSave": false,
+  "files.associations": {
+    "*.ld": "linkerscript",
+    "*.jlink": "plaintext",
+    "*.ioc": "ini"
+  }
+}

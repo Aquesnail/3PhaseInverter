@@ -1262,8 +1262,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 153.67 87.63 0)
-		(mirror y)
+		(at 153.67 107.95 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1272,9 +1272,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2cb321a8-4957-4d01-8350-ad33f40a5231")
+		(uuid "4f0a5d93-d443-4ec6-b862-4344b7e82af6")
 		(property "Reference" "#PWR06"
-			(at 153.67 91.44 0)
+			(at 153.67 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1285,7 +1285,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 153.67 82.55 0)
+			(at 153.67 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1295,7 +1295,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 87.63 0)
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1306,7 +1306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 87.63 0)
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1317,7 +1317,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 153.67 87.63 0)
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1328,7 +1328,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "742ec8d0-36ad-4314-a0d8-d4dfbbab35d3")
+			(uuid "b3123490-ad7d-4b16-97af-952e8960203a")
 		)
 		(instances
 			(project "Voltage"
@@ -1784,6 +1784,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDA")
+		(at 153.67 87.63 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c99fe2e9-e075-4a42-9085-998d9c639dc6")
+		(property "Reference" "#PWR05"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 153.67 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 153.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab59438d-ac21-46f4-8a4f-5e079af209fb")
+		)
+		(instances
+			(project "Voltage"
+				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 130.81 99.06 0)
 		(unit 1)
@@ -1859,85 +1938,6 @@
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 153.67 107.95 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7c8930d-5f1d-4c74-9a01-7d175a421597")
-		(property "Reference" "#PWR05"
-			(at 153.67 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 153.67 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a54e83c7-98ba-49c7-9d9d-9cbc2bd128ae")
-		)
-		(instances
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)

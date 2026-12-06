@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 2.0,
+          "corner_radius": 3.0,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.25,
+          "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -247,7 +247,7 @@
           "drill": 0.0
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
@@ -512,10 +512,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.127,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.127,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -569,7 +569,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -582,7 +582,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "Voltage.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -656,12 +656,42 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part",
+          "name": "Manufacturer Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -704,9 +734,14 @@
         "filename": "Voltage.kicad_sch",
         "name": "Voltage",
         "uuid": "8d026c0e-9417-4a36-9577-aa9e341c7f88"
+      },
+      {
+        "filename": "halfbridge.kicad_sch",
+        "name": "Voltage_Current",
+        "uuid": "2fab744c-159d-4ede-953d-ca7b911d1f2a"
       }
     ],
-    "used_designators": "#PWR1-37,C1-27,Grid_GND1,INA1-2,INB1-2,INC1-2,J1-22,L1,LLL1-2,OUTA1,OUTB1,OUTC1,PE_GND1,R1-63,U1-8",
+    "used_designators": "#PWR1-39,C1-29,Grid_GND1,INA1-2,INB1-2,INC1-2,J1-22,L1,LLL1-2,OUTA1,OUTB1,OUTC1,PE_GND1,R1-66,U1-9",
     "variants": []
   },
   "sheets": [
@@ -729,6 +764,14 @@
     [
       "9a3e4604-2ae2-424e-a422-8d68980db3cf",
       "ISO_Voltage_Sample2"
+    ],
+    [
+      "2fab744c-159d-4ede-953d-ca7b911d1f2a",
+      "Voltage_Current"
+    ],
+    [
+      "dd88d81e-7d98-4aa8-9197-350b768eed84",
+      "Sample"
     ]
   ],
   "text_variables": {},

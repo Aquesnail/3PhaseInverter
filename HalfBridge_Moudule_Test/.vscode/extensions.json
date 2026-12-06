@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    // C/C++ 语言服务：只留 clangd
+    "llvm-vs-code-extensions.vscode-clangd",
+    // 构建系统
+    "ms-vscode.cmake-tools",
+    "twxs.cmake",
+    // 调试 / 烧录（J-Link GDB Server）
+    "marus25.cortex-debug",
+    "ms-vscode.hexeditor"
+  ],
+  "unwantedRecommendations": [
+    // 不要启用 cpptools 的 IntelliSense，否则与 clangd 抢同一批文件、互相打架
+    "ms-vscode.cpptools"
+  ]
+}

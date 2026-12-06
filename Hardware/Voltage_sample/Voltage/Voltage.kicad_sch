@@ -2476,6 +2476,12 @@
 		(uuid "351032af-db11-45ee-a109-ffaab23adc09")
 	)
 	(junction
+		(at 162.814 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "366c9edf-4232-43ea-a139-dc3e5c4f195c")
+	)
+	(junction
 		(at 207.01 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2546,6 +2552,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89313820-b3e4-4c6b-99bb-db88458b338a")
+	)
+	(junction
+		(at 162.814 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ab653cf-d7d2-4fab-9908-9fa6dda43a3d")
 	)
 	(junction
 		(at 148.59 74.93)
@@ -2659,6 +2671,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 73.66) (xy 162.814 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "037d96f0-8616-4587-82a6-1766002a4fd1")
+	)
+	(wire
+		(pts
 			(xy 217.17 100.33) (xy 217.17 102.87)
 		)
 		(stroke
@@ -2686,6 +2708,16 @@
 			(type default)
 		)
 		(uuid "09ac4404-a2d3-4b99-9f76-54d9a9d7546f")
+	)
+	(wire
+		(pts
+			(xy 162.814 73.66) (xy 163.83 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0abfb55f-259c-4197-85d6-a120201070a3")
 	)
 	(wire
 		(pts
@@ -3089,6 +3121,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 76.2) (xy 162.814 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "560eb443-8a1c-4254-8a60-7ebb7ae9ecec")
+	)
+	(wire
+		(pts
 			(xy 182.88 55.88) (xy 190.5 55.88)
 		)
 		(stroke
@@ -3296,16 +3338,6 @@
 			(type default)
 		)
 		(uuid "7e4f1b6f-be25-41cb-8e6b-98ff0aee7fa8")
-	)
-	(wire
-		(pts
-			(xy 163.195 76.2) (xy 142.24 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fbbdfc9-6875-4613-82a9-d67f3ee898cc")
 	)
 	(wire
 		(pts
@@ -3829,16 +3861,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.195 73.66) (xy 142.24 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb04309f-f092-4b98-b0f4-204297e5bf22")
-	)
-	(wire
-		(pts
 			(xy 190.5 134.62) (xy 185.42 134.62)
 		)
 		(stroke
@@ -3856,6 +3878,16 @@
 			(type default)
 		)
 		(uuid "f0ea9308-3015-47d3-9508-be9c60ceff28")
+	)
+	(wire
+		(pts
+			(xy 162.814 76.2) (xy 163.83 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3292bf3-47bd-466c-91e6-1619a56444be")
 	)
 	(wire
 		(pts
@@ -3987,7 +4019,7 @@
 		)
 		(uuid "3f0f0cc7-0470-4507-bf57-243ad7d4b87e")
 	)
-	(label "AC-"
+	(label "CA-"
 		(at 190.5 76.2 180)
 		(effects
 			(font
@@ -4027,7 +4059,7 @@
 		)
 		(uuid "5b8487e7-2ff2-43a7-b660-fe38b780aeef")
 	)
-	(label "AC-"
+	(label "CA-"
 		(at 182.88 124.46 0)
 		(effects
 			(font
@@ -4047,7 +4079,7 @@
 		)
 		(uuid "67e5ba44-c3c1-4384-a052-0a393c6d6b31")
 	)
-	(label "AC+"
+	(label "CA+"
 		(at 182.88 148.59 0)
 		(effects
 			(font
@@ -4087,7 +4119,7 @@
 		)
 		(uuid "82eabb5c-4eca-4cf7-b90b-8193a6d79152")
 	)
-	(label "AC+"
+	(label "CA+"
 		(at 182.88 121.92 0)
 		(effects
 			(font
@@ -4157,7 +4189,7 @@
 		)
 		(uuid "bf1a636a-3f14-4e5d-aab9-ee2f07067786")
 	)
-	(label "AC+"
+	(label "CA+"
 		(at 190.5 73.66 180)
 		(effects
 			(font
@@ -4217,7 +4249,7 @@
 		)
 		(uuid "f09fa2d1-d4fe-4567-b6b4-970fc069e503")
 	)
-	(label "AC-"
+	(label "CA-"
 		(at 182.88 151.13 0)
 		(effects
 			(font
@@ -4566,7 +4598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15a57cbf-ee9e-402a-b6b6-b9bb2233dc3a")
-		(property "Reference" "OUTC1"
+		(property "Reference" "INC1"
 			(at 212.09 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +4699,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "OUTC1")
+					(reference "INC1")
 					(unit 1)
 				)
 			)
@@ -5898,7 +5930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7037d7ec-d095-483c-99fb-15f9757ee57b")
-		(property "Reference" "INA2"
+		(property "Reference" "OUTA1"
 			(at 69.85 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,7 +6031,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "INA2")
+					(reference "OUTA1")
 					(unit 1)
 				)
 			)
@@ -6017,7 +6049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "708a1b3f-a236-4a9a-88a2-5f6e7ab309d8")
-		(property "Reference" "OUTB1"
+		(property "Reference" "INB1"
 			(at 212.09 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6118,7 +6150,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "OUTB1")
+					(reference "INB1")
 					(unit 1)
 				)
 			)
@@ -6494,7 +6526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cc868c1-254e-4c3a-b9bb-d57fb71ff318")
-		(property "Reference" "INB2"
+		(property "Reference" "OUTB1"
 			(at 69.85 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6595,7 +6627,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "INB2")
+					(reference "OUTB1")
 					(unit 1)
 				)
 			)
@@ -6846,7 +6878,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ea35396-de33-4bb2-b839-8b7c91254a46")
-		(property "Reference" "INC2"
+		(property "Reference" "OUTC1"
 			(at 69.85 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6947,7 +6979,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "INC2")
+					(reference "OUTC1")
 					(unit 1)
 				)
 			)
@@ -8370,7 +8402,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faa3b946-daa0-4954-a849-c81de0139fd7")
-		(property "Reference" "OUTA1"
+		(property "Reference" "INA1"
 			(at 212.09 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8471,7 +8503,7 @@
 		(instances
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88"
-					(reference "OUTA1")
+					(reference "INA1")
 					(unit 1)
 				)
 			)
@@ -8524,8 +8556,8 @@
 		)
 	)
 	(sheet
-		(at 163.195 71.12)
-		(size 20.32 7.62)
+		(at 162.814 71.12)
+		(size 20.701 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -8539,7 +8571,7 @@
 		)
 		(uuid "9a3e4604-2ae2-424e-a422-8d68980db3cf")
 		(property "Sheetname" "ISO_Voltage_Sample2"
-			(at 176.276 70.612 0)
+			(at 175.895 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8550,7 +8582,7 @@
 			)
 		)
 		(property "Sheetfile" "ISO_Voltage_Sample.kicad_sch"
-			(at 163.195 79.3246 0)
+			(at 162.814 79.3246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8601,7 +8633,7 @@
 			)
 		)
 		(pin "VINN" input
-			(at 163.195 76.2 180)
+			(at 162.814 73.66 180)
 			(uuid "fada0bde-a9d3-438e-b16c-acf57b124c4a")
 			(effects
 				(font
@@ -8611,7 +8643,7 @@
 			)
 		)
 		(pin "VINP" input
-			(at 163.195 73.66 180)
+			(at 162.814 76.2 180)
 			(uuid "fc7d8948-6f67-4241-bba1-940d64532613")
 			(effects
 				(font

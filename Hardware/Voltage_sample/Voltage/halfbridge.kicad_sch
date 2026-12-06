@@ -1,0 +1,124 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f3679361-78c5-4d28-b3bd-4cb37d63364f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 49.022 37.338)
+		(size 12.7 11.684)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dd88d81e-7d98-4aa8-9197-350b768eed84")
+		(property "Sheetname" "Sample"
+			(at 49.022 36.6264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sample.kicad_sch"
+			(at 49.022 49.6066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "INN" input
+			(at 49.022 41.91 180)
+			(uuid "574f9c80-0896-4753-ba74-f106aa3146b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INP" input
+			(at 49.022 44.45 180)
+			(uuid "4fa570cf-12c6-4fb7-9f67-fd8293793c09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IOUTN" input
+			(at 61.722 46.99 0)
+			(uuid "65bceffb-81cd-4c72-a9da-b62f51e96d5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IOUTP" input
+			(at 61.722 44.45 0)
+			(uuid "f0097378-1b02-48d4-bb6d-609ea92e3d4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUTN" input
+			(at 61.722 41.91 0)
+			(uuid "e9770a64-611b-497f-b62d-a016b32818f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUTP" input
+			(at 61.722 39.37 0)
+			(uuid "a94aebd1-00bb-4d95-8959-ca42df5a7669")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "halfbridge"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
+					(page "1")
+				)
+			)
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "6")
+		)
+	)
+)

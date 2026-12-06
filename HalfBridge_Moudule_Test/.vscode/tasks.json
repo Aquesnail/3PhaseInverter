@@ -1,0 +1,117 @@
+{
+  "version": "2.0.0",
+  // ===========================================================================
+  //  全部为原生命令：cmake / arm-none-eabi-size / JLink.exe
+  //  工具链已在 PATH 上（G:\Environment 的 ARM GCC 15.2 / Ninja / CMake 3.31），
+  //  不再需要 powershell 包装。
+  //
+  //  注意：PATH 里的裸 "jlink" 是 JDK 的 Java 工具，所以 J-Link 必须写全路径。
+  // ===========================================================================
+  "tasks": [
+    {
+      "label": "1 配置: CMake (Debug)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "Debug"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "1 配置: CMake (Release)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "Release"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "2 编译: Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "Debug"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "2 编译: Release",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "Release"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "problemMatcher": ["$gcc"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "3 清理: 删除 build 目录",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["-E", "rm", "-rf", "build"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "4 烧录: J-Link (Debug ELF)",
+      "type": "shell",
+      "command": "G:\\Environment\\JLink_V956\\JLink.exe",
+      "args": [
+        "-device", "STM32G474CB",
+        "-if", "SWD",
+        "-speed", "4000",
+        "-autoconnect", "1",
+        "-ExitOnError", "1",
+        "-CommanderScript", ".vscode/jlink/flash.jlink"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "2 编译: Debug",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "5 擦除: J-Link 全片擦除",
+      "type": "shell",
+      "command": "G:\\Environment\\JLink_V956\\JLink.exe",
+      "args": [
+        "-device", "STM32G474CB",
+        "-if", "SWD",
+        "-speed", "4000",
+        "-autoconnect", "1",
+        "-ExitOnError", "1",
+        "-CommanderScript", ".vscode/jlink/erase.jlink"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "6 复位运行: J-Link",
+      "type": "shell",
+      "command": "G:\\Environment\\JLink_V956\\JLink.exe",
+      "args": [
+        "-device", "STM32G474CB",
+        "-if", "SWD",
+        "-speed", "4000",
+        "-autoconnect", "1",
+        "-ExitOnError", "1",
+        "-CommanderScript", ".vscode/jlink/reset.jlink"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "7 体积: size",
+      "type": "shell",
+      "command": "arm-none-eabi-size",
+      "args": ["build/Debug/Test1.elf"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    }
+  ]
+}

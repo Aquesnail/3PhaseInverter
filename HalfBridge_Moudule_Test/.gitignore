@@ -1,0 +1,17 @@
+# VSCode：共享工程配置（clangd / tasks / launch），忽略个人本地状态
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!/.vscode/launch.json
+!/.vscode/extensions.json
+!/.vscode/jlink/
+/.cache
+/cmake/stm32cubemx/
+/Drivers
+/build
+.mxproject
+CMakeUserPresets.json
+*.elf
+*.bin
+*.hex
+*.map

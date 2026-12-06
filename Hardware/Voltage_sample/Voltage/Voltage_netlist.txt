@@ -1,0 +1,547 @@
+( { EESchema Netlist Version 1.1 created  2026-12-06T21:21:29 }
+ ( /05fbdaab-3726-4fe3-9ded-e631d61c7d35 Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal  J7 Conn_01x04_Pin
+  (    1 +5VA )
+  (    2 GNDA )
+  (    3 unconnected-(J7-Pin_3-Pad3) )
+  (    4 GNDA )
+ )
+ ( /0624feca-b2ba-4738-ba42-def076f00e0b Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C11 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    2 /Voltage/N_Point )
+ )
+ ( /0e786fa5-18e6-4b7a-a4f5-3ac7932de133 Capacitor_SMD:C_0603_1608Metric  C26 4.7uF
+  (    1 +5VA )
+  (    2 GNDA )
+ )
+ ( /15a57cbf-ee9e-402a-b6b6-b9bb2233dc3a JLCImport:T44001  INC1 T44001
+  (    1 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    2 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    3 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    4 /Voltage/ISO_Voltage_Sample1/VINN )
+ )
+ ( /2476acc0-ec5b-45b6-bc35-4049316770e7 Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical  J5 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VAC )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /24e36bc5-5bec-4757-819b-4ebfa4700464 JLCImport:3Ph_Com_L  LLL1 1mH
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 Net-(LLL1-Pad2) )
+  (    3 /Voltage/ISO_Voltage_Sample/VINN )
+  (    4 Net-(LLL1-Pad4) )
+  (    5 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    6 Net-(LLL1-Pad6) )
+ )
+ ( /296a0152-2b91-4446-9e38-eb1044a86820 Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical  J4 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VBC )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /34c3582c-bfa0-440c-a721-768a37790937 Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical  J3 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VAB )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /4a895316-ff69-4454-b895-247481b90fe6 Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical  J9 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VBC )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /5c57a61b-3aaa-4df3-bc33-a9346bd9705b Capacitor_THT:C_Rect_L9.0mm_W2.5mm_P7.50mm_MKT  C23 4.7nF
+  (    1 /Voltage/N_Point )
+  (    2 Net-(C23-Pad2) )
+ )
+ ( /62065cd5-1d07-4094-88f0-fd026d918fff Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C9 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample/VINN )
+  (    2 /Voltage/N_Point )
+ )
+ ( /6ea945d7-0b36-4df1-9fcc-b15d02c9dd36 Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical  J6 Conn_01x04_Pin
+  (    1 +5VA )
+  (    2 GNDA )
+  (    3 unconnected-(J6-Pin_3-Pad3) )
+  (    4 GNDA )
+ )
+ ( /7037d7ec-d095-483c-99fb-15f9757ee57b JLCImport:T44001  OUTA1 T44001
+  (    1 Net-(LLL1-Pad2) )
+  (    2 Net-(LLL1-Pad2) )
+  (    3 Net-(LLL1-Pad2) )
+  (    4 Net-(LLL1-Pad2) )
+ )
+ ( /708a1b3f-a236-4a9a-88a2-5f6e7ab309d8 JLCImport:T44001  INB1 T44001
+  (    1 /Voltage/ISO_Voltage_Sample/VINN )
+  (    2 /Voltage/ISO_Voltage_Sample/VINN )
+  (    3 /Voltage/ISO_Voltage_Sample/VINN )
+  (    4 /Voltage/ISO_Voltage_Sample/VINN )
+ )
+ ( /78be4805-cb6a-4166-9e5a-b3a8d64fc975 JLCImport:T44001  PE_GND1 T44001
+  (    1 Net-(C23-Pad2) )
+  (    2 Net-(C23-Pad2) )
+  (    3 Net-(C23-Pad2) )
+  (    4 Net-(C23-Pad2) )
+ )
+ ( /7ec14f8c-03cb-48d5-a635-8b2c5a7137f9 Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C10 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample/VINN )
+  (    2 /Voltage/N_Point )
+ )
+ ( /86be157a-9fac-4fa1-975e-02633322eb51 Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C7 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 /Voltage/N_Point )
+ )
+ ( /8cc868c1-254e-4c3a-b9bb-d57fb71ff318 JLCImport:T44001  OUTB1 T44001
+  (    1 Net-(LLL1-Pad4) )
+  (    2 Net-(LLL1-Pad4) )
+  (    3 Net-(LLL1-Pad4) )
+  (    4 Net-(LLL1-Pad4) )
+ )
+ ( /9ea35396-de33-4bb2-b839-8b7c91254a46 JLCImport:T44001  OUTC1 T44001
+  (    1 Net-(LLL1-Pad6) )
+  (    2 Net-(LLL1-Pad6) )
+  (    3 Net-(LLL1-Pad6) )
+  (    4 Net-(LLL1-Pad6) )
+ )
+ ( /a4412ea0-5150-47d3-a6bd-9def82a7ef5e Connector_JST:JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal  J2 Conn_01x10_Pin
+  (    1 GNDA )
+  (    2 /Voltage/AB+ )
+  (    3 /Voltage/AB- )
+  (    4 GNDA )
+  (    5 /Voltage/CA+ )
+  (    6 /Voltage/CA- )
+  (    7 GNDA )
+  (    8 /Voltage/BC+ )
+  (    9 /Voltage/BC- )
+  (   10 GNDA )
+ )
+ ( /ae1bfdbf-3384-42a1-9381-8b005fb21ab1 Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical  J10 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VAC )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /c187b5f3-862c-4601-a863-2f7234d3db69 Connector_JST:JST_PH_B10B-PH-K_1x10_P2.00mm_Vertical  J1 Conn_01x10_Pin
+  (    1 GNDA )
+  (    2 /Voltage/AB+ )
+  (    3 /Voltage/AB- )
+  (    4 GNDA )
+  (    5 /Voltage/CA+ )
+  (    6 /Voltage/CA- )
+  (    7 GNDA )
+  (    8 /Voltage/BC+ )
+  (    9 /Voltage/BC- )
+  (   10 GNDA )
+ )
+ ( /c396fb60-3d2e-45d3-bf3d-0d94b9b9bdd5 Capacitor_SMD:C_0603_1608Metric  C25 4.7uF
+  (    1 Net-(U8-EN) )
+  (    2 GNDA )
+ )
+ ( /ced17cf4-58e4-4333-8dcb-6d9fa87c4775 Inductor_SMD:L_APV_APH0420  L1 4.7uH
+  (    1 +5VA )
+  (    2 Net-(U8-EN) )
+ )
+ ( /d16f5732-5e33-4cc7-80b9-29ee6157bc8a Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical  J8 Conn_01x02_Pin
+  (    1 /Voltage/ISO_VAB )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /d817f819-94a2-44f4-ad2f-c56f117dce3b Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C8 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 /Voltage/N_Point )
+ )
+ ( /dcb20dee-027c-4509-aecd-a0fbcefeb880 Capacitor_SMD:C_0603_1608Metric  C24 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /e16d75f3-8dd0-4771-91b9-fdac5f814925 Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4  C12 4.7uF_450V_MKP
+  (    1 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    2 /Voltage/N_Point )
+ )
+ ( /f8d3c876-12cd-45fd-b613-7746f17a64ab Package_TO_SOT_SMD:SOT-23-5  U8 LP5907MFX-3.3
+  (    1 Net-(U8-EN) )
+  (    2 GNDA )
+  (    3 Net-(U8-EN) )
+  (    4 unconnected-(U8-NC-Pad4) )
+  (    5 +3.3VA )
+ )
+ ( /faa3b946-daa0-4954-a849-c81de0139fd7 JLCImport:T44001  INA1 T44001
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 /Voltage/ISO_Voltage_Sample/VINP )
+  (    3 /Voltage/ISO_Voltage_Sample/VINP )
+  (    4 /Voltage/ISO_Voltage_Sample/VINP )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/14a07abe-bd40-4585-9bbe-11df7bf77ca0 Capacitor_SMD:C_0603_1608Metric  C5 1uF
+  (    1 /Voltage/ISO_VAB )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/25a19e5b-d11d-4d41-9bf0-611fbdc2dc20 Resistor_SMD:R_0603_1608Metric  R15 10K_0.1%
+  (    1 Net-(U3B-+) )
+  (    2 1.65V_Bias )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/286007ce-60b7-4042-96a5-c7c3edc3e228 Resistor_SMD:R_0603_1608Metric  R6 10R
+  (    1 Net-(U1-INN) )
+  (    2 Net-(R10-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/2a7f2d45-047d-4306-b005-6ab1637b8525 Resistor_SMD:R_0603_1608Metric  R38 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample/OUT- )
+  (    2 Net-(U3A-+) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/340b20cf-7958-4f40-a221-641f395702cf Resistor_SMD:R_0603_1608Metric  R3 33K
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 Net-(R3-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/3a2f4be5-8526-4832-b3e4-7ce2d4158712 Resistor_SMD:R_0603_1608Metric  R7 33K
+  (    1 Net-(R3-Pad2) )
+  (    2 Net-(R7-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/3b93cb5d-4438-4ff3-8ef5-68759e9c6562 Resistor_SMD:R_0603_1608Metric  R18 10K_0.1%
+  (    1 Net-(R13-Pad2) )
+  (    2 Net-(U3B--) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/46561bd1-203e-47ab-a673-a4052608d53d Resistor_SMD:R_0603_1608Metric  R5 10R
+  (    1 Net-(U1-INP) )
+  (    2 Net-(R12-Pad1) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/469cc21c-d3cd-47ff-ac2b-553895464e7f Resistor_SMD:R_0603_1608Metric  R4 10K_0.1%
+  (    1 Net-(U3B--) )
+  (    2 /Voltage/ISO_Voltage_Sample/OUT- )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/4df19f93-3f14-4bca-a857-f2a1bf7995d8 Capacitor_SMD:C_0603_1608Metric  C1 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/4ff3925c-2fb7-4624-96f6-56e6e31b5dd7 Resistor_SMD:R_0603_1608Metric  R8 33K
+  (    1 Net-(R7-Pad2) )
+  (    2 Net-(R12-Pad1) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/52c2b25e-bda7-4106-ac41-607cf5a63b71 Package_SO:MSOP-8_3x3mm_P0.65mm  U3 
+  (    1 Net-(R56-Pad2) )
+  (    2 Net-(U3A--) )
+  (    3 Net-(U3A-+) )
+  (    4 GNDA )
+  (    5 Net-(U3B-+) )
+  (    6 Net-(U3B--) )
+  (    7 Net-(R13-Pad2) )
+  (    8 +3.3VA )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/52daf367-3561-41ee-9e70-58869d0a88e3 Resistor_SMD:R_0603_1608Metric  R10 33K
+  (    1 Net-(R10-Pad1) )
+  (    2 Net-(R10-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/76bc2330-03fb-406f-9469-7d62092f2637 Capacitor_SMD:C_0603_1608Metric  C3 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/78d40848-9fcf-4d67-a420-8f0b60516773 Resistor_SMD:R_0603_1608Metric  R12 1K
+  (    1 Net-(R12-Pad1) )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/7ce11519-0aea-4591-ac00-f163159c5698 Resistor_SMD:R_0603_1608Metric  R1 33K
+  (    1 /Voltage/ISO_Voltage_Sample/VINN )
+  (    2 Net-(R1-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/84242cc7-42ec-46f1-8637-132a2c0e4611 Capacitor_SMD:C_0402_1005Metric  C2 100pF
+  (    1 Net-(U1-INP) )
+  (    2 Net-(U1-INN) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/a2996d84-7768-4820-a9cc-3c0d57eb98f6 Capacitor_SMD:C_0603_1608Metric  C4 1uF
+  (    1 /Voltage/ISO_VAB )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/ac6cdc14-8c2e-4c3d-bddd-0ef73fc98289 JLCImport:NSI1312D-DSWVR  U1 NSI1312D-DSWVR
+  (    1 /Voltage/ISO_VAB )
+  (    2 Net-(U1-INP) )
+  (    3 Net-(U1-INN) )
+  (    4 /Voltage/IGNDAB )
+  (    5 GNDA )
+  (    6 /Voltage/ISO_Voltage_Sample/OUT- )
+  (    7 /Voltage/ISO_Voltage_Sample/OUT+ )
+  (    8 +3.3VA )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/ba0287cb-d44d-4464-b4e1-88efd6a71c07 Resistor_SMD:R_0603_1608Metric  R14 10K_0.1%
+  (    1 Net-(U3B-+) )
+  (    2 /Voltage/ISO_Voltage_Sample/OUT+ )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/c349e3e0-b7e1-4165-a3b5-36fdd123f2d6 Resistor_SMD:R_0603_1608Metric  R13 50R
+  (    1 /Voltage/AB+ )
+  (    2 Net-(R13-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/d9bde712-bd3e-4486-a941-3eed1e072b41 Resistor_SMD:R_0603_1608Metric  R53 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample/OUT+ )
+  (    2 Net-(U3A--) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/dba346f5-7b9f-4353-b2da-252f04e6dcc2 Resistor_SMD:R_0603_1608Metric  R56 10K_0.1%
+  (    1 Net-(U3A--) )
+  (    2 Net-(R56-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/effe8004-cba6-4ba3-a273-4dd4d9199e90 Resistor_SMD:R_0603_1608Metric  R61 50R
+  (    1 /Voltage/AB- )
+  (    2 Net-(R56-Pad2) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/f36e4329-9c0a-4c90-b609-b695b05d9253 Resistor_SMD:R_0603_1608Metric  R9 33K
+  (    1 Net-(R1-Pad2) )
+  (    2 Net-(R10-Pad1) )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/fa726b72-6864-4a71-953e-91b6a7efd8dc Resistor_SMD:R_0603_1608Metric  R11 1K
+  (    1 Net-(R10-Pad2) )
+  (    2 /Voltage/IGNDAB )
+ )
+ ( /b00d5264-8919-477f-a456-5f0073e27a71/fd357d5e-237d-4a53-9c0a-ff2abe53a5e6 Resistor_SMD:R_0603_1608Metric  R35 10K_0.1%
+  (    1 Net-(U3A-+) )
+  (    2 1.65V_Bias )
+ )
+ ( /9279da55-c3c2-4f20-a917-cea4af25cd90/271e4bd8-cf8c-428a-a29e-2959b0882a2e Resistor_SMD:R_0603_1608Metric  R19 10K
+  (    1 Net-(C6-Pad1) )
+  (    2 +3.3VA )
+ )
+ ( /9279da55-c3c2-4f20-a917-cea4af25cd90/79f8439f-6d2f-4c7e-8082-401279bdf276 Package_TO_SOT_SMD:SOT-23-5_HandSoldering  U2 TP2311-TR
+  (    1 1.65V_Bias )
+  (    2 GNDA )
+  (    3 Net-(C6-Pad1) )
+  (    4 1.65V_Bias )
+  (    5 +3.3VA )
+ )
+ ( /9279da55-c3c2-4f20-a917-cea4af25cd90/82d4e399-3d49-4691-b712-9c411fb83858 Capacitor_SMD:C_0603_1608Metric  C27 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /9279da55-c3c2-4f20-a917-cea4af25cd90/8da63b2b-2478-4c62-9ab5-70e100c8d38c Resistor_SMD:R_0603_1608Metric  R20 10K
+  (    1 GNDA )
+  (    2 Net-(C6-Pad1) )
+ )
+ ( /9279da55-c3c2-4f20-a917-cea4af25cd90/f5fc4c9e-c37f-4f77-8557-73185bfb4cb1 Capacitor_SMD:C_0603_1608Metric  C6 10uF
+  (    1 Net-(C6-Pad1) )
+  (    2 GNDA )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/14a07abe-bd40-4585-9bbe-11df7bf77ca0 Capacitor_SMD:C_0603_1608Metric  C15 1uF
+  (    1 /Voltage/ISO_VBC )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/25a19e5b-d11d-4d41-9bf0-611fbdc2dc20 Resistor_SMD:R_0603_1608Metric  R16 10K_0.1%
+  (    1 Net-(U5B-+) )
+  (    2 1.65V_Bias )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/286007ce-60b7-4042-96a5-c7c3edc3e228 Resistor_SMD:R_0603_1608Metric  R30 10R
+  (    1 Net-(U4-INN) )
+  (    2 Net-(R23-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/2a7f2d45-047d-4306-b005-6ab1637b8525 Resistor_SMD:R_0603_1608Metric  R51 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample1/OUT- )
+  (    2 Net-(U5A-+) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/340b20cf-7958-4f40-a221-641f395702cf Resistor_SMD:R_0603_1608Metric  R25 33K
+  (    1 /Voltage/ISO_Voltage_Sample/VINN )
+  (    2 Net-(R25-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/3a2f4be5-8526-4832-b3e4-7ce2d4158712 Resistor_SMD:R_0603_1608Metric  R26 33K
+  (    1 Net-(R25-Pad2) )
+  (    2 Net-(R26-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/3b93cb5d-4438-4ff3-8ef5-68759e9c6562 Resistor_SMD:R_0603_1608Metric  R33 10K_0.1%
+  (    1 Net-(R33-Pad1) )
+  (    2 Net-(U5B--) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/46561bd1-203e-47ab-a673-a4052608d53d Resistor_SMD:R_0603_1608Metric  R29 10R
+  (    1 Net-(U4-INP) )
+  (    2 Net-(R27-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/469cc21c-d3cd-47ff-ac2b-553895464e7f Resistor_SMD:R_0603_1608Metric  R32 10K_0.1%
+  (    1 Net-(U5B--) )
+  (    2 /Voltage/ISO_Voltage_Sample1/OUT- )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/4df19f93-3f14-4bca-a857-f2a1bf7995d8 Capacitor_SMD:C_0603_1608Metric  C17 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/4ff3925c-2fb7-4624-96f6-56e6e31b5dd7 Resistor_SMD:R_0603_1608Metric  R27 33K
+  (    1 Net-(R26-Pad2) )
+  (    2 Net-(R27-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/52c2b25e-bda7-4106-ac41-607cf5a63b71 Package_SO:MSOP-8_3x3mm_P0.65mm  U5 
+  (    1 Net-(R57-Pad2) )
+  (    2 Net-(U5A--) )
+  (    3 Net-(U5A-+) )
+  (    4 GNDA )
+  (    5 Net-(U5B-+) )
+  (    6 Net-(U5B--) )
+  (    7 Net-(R33-Pad1) )
+  (    8 +3.3VA )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/52daf367-3561-41ee-9e70-58869d0a88e3 Resistor_SMD:R_0603_1608Metric  R23 33K
+  (    1 Net-(R22-Pad2) )
+  (    2 Net-(R23-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/76bc2330-03fb-406f-9469-7d62092f2637 Capacitor_SMD:C_0603_1608Metric  C16 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/78d40848-9fcf-4d67-a420-8f0b60516773 Resistor_SMD:R_0603_1608Metric  R28 1K
+  (    1 Net-(R27-Pad2) )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/7ce11519-0aea-4591-ac00-f163159c5698 Resistor_SMD:R_0603_1608Metric  R21 33K
+  (    1 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    2 Net-(R21-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/84242cc7-42ec-46f1-8637-132a2c0e4611 Capacitor_SMD:C_0402_1005Metric  C13 100pF
+  (    1 Net-(U4-INP) )
+  (    2 Net-(U4-INN) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/a2996d84-7768-4820-a9cc-3c0d57eb98f6 Capacitor_SMD:C_0603_1608Metric  C14 1uF
+  (    1 /Voltage/ISO_VBC )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/ac6cdc14-8c2e-4c3d-bddd-0ef73fc98289 JLCImport:NSI1312D-DSWVR  U4 NSI1312D-DSWVR
+  (    1 /Voltage/ISO_VBC )
+  (    2 Net-(U4-INP) )
+  (    3 Net-(U4-INN) )
+  (    4 /Voltage/IGNDBC )
+  (    5 GNDA )
+  (    6 /Voltage/ISO_Voltage_Sample1/OUT- )
+  (    7 /Voltage/ISO_Voltage_Sample1/OUT+ )
+  (    8 +3.3VA )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/ba0287cb-d44d-4464-b4e1-88efd6a71c07 Resistor_SMD:R_0603_1608Metric  R31 10K_0.1%
+  (    1 Net-(U5B-+) )
+  (    2 /Voltage/ISO_Voltage_Sample1/OUT+ )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/c349e3e0-b7e1-4165-a3b5-36fdd123f2d6 Resistor_SMD:R_0603_1608Metric  R59 50R
+  (    1 /Voltage/BC+ )
+  (    2 Net-(R33-Pad1) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/d9bde712-bd3e-4486-a941-3eed1e072b41 Resistor_SMD:R_0603_1608Metric  R54 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample1/OUT+ )
+  (    2 Net-(U5A--) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/dba346f5-7b9f-4353-b2da-252f04e6dcc2 Resistor_SMD:R_0603_1608Metric  R57 10K_0.1%
+  (    1 Net-(U5A--) )
+  (    2 Net-(R57-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/effe8004-cba6-4ba3-a273-4dd4d9199e90 Resistor_SMD:R_0603_1608Metric  R62 50R
+  (    1 /Voltage/BC- )
+  (    2 Net-(R57-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/f36e4329-9c0a-4c90-b609-b695b05d9253 Resistor_SMD:R_0603_1608Metric  R22 33K
+  (    1 Net-(R21-Pad2) )
+  (    2 Net-(R22-Pad2) )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/fa726b72-6864-4a71-953e-91b6a7efd8dc Resistor_SMD:R_0603_1608Metric  R24 1K
+  (    1 Net-(R23-Pad2) )
+  (    2 /Voltage/IGNDBC )
+ )
+ ( /9cbdb028-646f-49dd-9d2d-f64d91f98ae8/fd357d5e-237d-4a53-9c0a-ff2abe53a5e6 Resistor_SMD:R_0603_1608Metric  R36 10K_0.1%
+  (    1 Net-(U5A-+) )
+  (    2 1.65V_Bias )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/14a07abe-bd40-4585-9bbe-11df7bf77ca0 Capacitor_SMD:C_0603_1608Metric  C20 1uF
+  (    1 /Voltage/ISO_VAC )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/25a19e5b-d11d-4d41-9bf0-611fbdc2dc20 Resistor_SMD:R_0603_1608Metric  R17 10K_0.1%
+  (    1 Net-(U7B-+) )
+  (    2 1.65V_Bias )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/286007ce-60b7-4042-96a5-c7c3edc3e228 Resistor_SMD:R_0603_1608Metric  R48 10R
+  (    1 Net-(U6-INN) )
+  (    2 Net-(R41-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/2a7f2d45-047d-4306-b005-6ab1637b8525 Resistor_SMD:R_0603_1608Metric  R52 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample2/OUT- )
+  (    2 Net-(U7A-+) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/340b20cf-7958-4f40-a221-641f395702cf Resistor_SMD:R_0603_1608Metric  R43 33K
+  (    1 /Voltage/ISO_Voltage_Sample1/VINN )
+  (    2 Net-(R43-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/3a2f4be5-8526-4832-b3e4-7ce2d4158712 Resistor_SMD:R_0603_1608Metric  R44 33K
+  (    1 Net-(R43-Pad2) )
+  (    2 Net-(R44-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/3b93cb5d-4438-4ff3-8ef5-68759e9c6562 Resistor_SMD:R_0603_1608Metric  R34 10K_0.1%
+  (    1 Net-(R34-Pad1) )
+  (    2 Net-(U7B--) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/46561bd1-203e-47ab-a673-a4052608d53d Resistor_SMD:R_0603_1608Metric  R47 10R
+  (    1 Net-(U6-INP) )
+  (    2 Net-(R45-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/469cc21c-d3cd-47ff-ac2b-553895464e7f Resistor_SMD:R_0603_1608Metric  R50 10K_0.1%
+  (    1 Net-(U7B--) )
+  (    2 /Voltage/ISO_Voltage_Sample2/OUT- )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/4df19f93-3f14-4bca-a857-f2a1bf7995d8 Capacitor_SMD:C_0603_1608Metric  C22 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/4ff3925c-2fb7-4624-96f6-56e6e31b5dd7 Resistor_SMD:R_0603_1608Metric  R45 33K
+  (    1 Net-(R44-Pad2) )
+  (    2 Net-(R45-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/52c2b25e-bda7-4106-ac41-607cf5a63b71 Package_SO:MSOP-8_3x3mm_P0.65mm  U7 
+  (    1 Net-(R58-Pad2) )
+  (    2 Net-(U7A--) )
+  (    3 Net-(U7A-+) )
+  (    4 GNDA )
+  (    5 Net-(U7B-+) )
+  (    6 Net-(U7B--) )
+  (    7 Net-(R34-Pad1) )
+  (    8 +3.3VA )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/52daf367-3561-41ee-9e70-58869d0a88e3 Resistor_SMD:R_0603_1608Metric  R41 33K
+  (    1 Net-(R40-Pad2) )
+  (    2 Net-(R41-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/76bc2330-03fb-406f-9469-7d62092f2637 Capacitor_SMD:C_0603_1608Metric  C21 1uF
+  (    1 +3.3VA )
+  (    2 GNDA )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/78d40848-9fcf-4d67-a420-8f0b60516773 Resistor_SMD:R_0603_1608Metric  R46 1K
+  (    1 Net-(R45-Pad2) )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/7ce11519-0aea-4591-ac00-f163159c5698 Resistor_SMD:R_0603_1608Metric  R39 33K
+  (    1 /Voltage/ISO_Voltage_Sample/VINP )
+  (    2 Net-(R39-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/84242cc7-42ec-46f1-8637-132a2c0e4611 Capacitor_SMD:C_0402_1005Metric  C18 100pF
+  (    1 Net-(U6-INP) )
+  (    2 Net-(U6-INN) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/a2996d84-7768-4820-a9cc-3c0d57eb98f6 Capacitor_SMD:C_0603_1608Metric  C19 1uF
+  (    1 /Voltage/ISO_VAC )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/ac6cdc14-8c2e-4c3d-bddd-0ef73fc98289 JLCImport:NSI1312D-DSWVR  U6 NSI1312D-DSWVR
+  (    1 /Voltage/ISO_VAC )
+  (    2 Net-(U6-INP) )
+  (    3 Net-(U6-INN) )
+  (    4 /Voltage/IGNDAC )
+  (    5 GNDA )
+  (    6 /Voltage/ISO_Voltage_Sample2/OUT- )
+  (    7 /Voltage/ISO_Voltage_Sample2/OUT+ )
+  (    8 +3.3VA )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/ba0287cb-d44d-4464-b4e1-88efd6a71c07 Resistor_SMD:R_0603_1608Metric  R49 10K_0.1%
+  (    1 Net-(U7B-+) )
+  (    2 /Voltage/ISO_Voltage_Sample2/OUT+ )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/c349e3e0-b7e1-4165-a3b5-36fdd123f2d6 Resistor_SMD:R_0603_1608Metric  R60 50R
+  (    1 /Voltage/CA+ )
+  (    2 Net-(R34-Pad1) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/d9bde712-bd3e-4486-a941-3eed1e072b41 Resistor_SMD:R_0603_1608Metric  R55 10K_0.1%
+  (    1 /Voltage/ISO_Voltage_Sample2/OUT+ )
+  (    2 Net-(U7A--) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/dba346f5-7b9f-4353-b2da-252f04e6dcc2 Resistor_SMD:R_0603_1608Metric  R58 10K_0.1%
+  (    1 Net-(U7A--) )
+  (    2 Net-(R58-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/effe8004-cba6-4ba3-a273-4dd4d9199e90 Resistor_SMD:R_0603_1608Metric  R63 50R
+  (    1 /Voltage/CA- )
+  (    2 Net-(R58-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/f36e4329-9c0a-4c90-b609-b695b05d9253 Resistor_SMD:R_0603_1608Metric  R40 33K
+  (    1 Net-(R39-Pad2) )
+  (    2 Net-(R40-Pad2) )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/fa726b72-6864-4a71-953e-91b6a7efd8dc Resistor_SMD:R_0603_1608Metric  R42 1K
+  (    1 Net-(R41-Pad2) )
+  (    2 /Voltage/IGNDAC )
+ )
+ ( /9a3e4604-2ae2-424e-a422-8d68980db3cf/fd357d5e-237d-4a53-9c0a-ff2abe53a5e6 Resistor_SMD:R_0603_1608Metric  R37 10K_0.1%
+  (    1 Net-(U7A-+) )
+  (    2 1.65V_Bias )
+ )
+)
+*

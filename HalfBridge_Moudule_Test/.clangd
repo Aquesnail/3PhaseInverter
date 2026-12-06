@@ -1,0 +1,49 @@
+# =============================================================================
+#  clangd 项目配置 —— STM32G474 / arm-none-eabi-gcc
+#
+#  作用：
+#    1) 指定 clangd 用 arm-none-eabi-gcc 来"假装编译"，从而拿到 newlib 的
+#       系统头文件路径、__arm__ 等内建宏，避免 <stdint.h>/<string.h> 报红。
+#    2) 剔除 clangd 不认识或仅对 GCC 链接/统计有意义的编译开关。
+#
+#  注意：
+#    * 真正的 include 路径 / -D 宏来自 build/Debug/compile_commands.json
+#      （由 CMake 的 CMAKE_EXPORT_COMPILE_COMMANDS 生成），这里只做兜底补充。
+#    * query-driver 白名单在 .vscode/settings.json 的 clangd.arguments 里，
+#      两处路径必须指向同一个 arm-none-eabi-gcc.exe。
+#    * 已知小瑕疵：单独打开 Core/Inc/stm32g4xx_hal_conf.h 时，clangd 会把
+#      这个非自包含头当成独立翻译单元，在 #include "stm32g4xx_hal_rcc.h"
+#      处误报一条 unknown type name 'HAL_StatusTypeDef'。打开任意 .c 文件
+#      时不出现，属正常现象（GCC 编译无此问题）。
+# =============================================================================
+
+CompileFlags:
+  # 用于查询系统头文件/内建宏
+  Compiler: G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+
+  Remove:
+    - -fstack-usage          # GCC 专有，clangd 会告警
+    - -fcyclomatic-complexity
+    - -mthumb-interwork
+    - -mno-thumb-interwork
+
+  # 兜底：文件暂时没有 compile_commands 条目时（例如尚未加入 CMakeLists 的新 .c）
+  # 仍能正确解析，不会被当成 x86 主机代码。
+  Add:
+    - -mcpu=cortex-m4
+    - -mfpu=fpv4-sp-d16
+    - -mfloat-abi=hard
+    - -mthumb
+    - -std=gnu11
+    - -DUSE_HAL_DRIVER
+    - -DSTM32G474xx
+
+# 头文件里的大量 "未使用"/"缺少包含" 提示对 HAL/CMSIS 没意义，关掉降噪
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None
+  Suppress:
+    - -Wunused-parameter
+    - -Wunused-variable
+    - -Wunused-but-set-variable
+    - -Wunknown-pragmas

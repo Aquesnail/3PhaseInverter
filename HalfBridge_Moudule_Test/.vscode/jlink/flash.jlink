@@ -1,0 +1,4 @@
+loadfile "build/Debug/Test1.elf"
+r
+g
+exit
