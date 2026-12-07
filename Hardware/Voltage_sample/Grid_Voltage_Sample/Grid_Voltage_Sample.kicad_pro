@@ -505,7 +505,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Grid_VI_Sample.kicad_pro",
+    "filename": "Grid_Voltage_Sample.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -582,7 +582,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "Grid_VI_Sample.csv",
+    "bom_export_filename": "Grid_Voltage_Sample.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -731,36 +731,36 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Grid_VI_Sample.kicad_sch",
-        "name": "Grid_VI_Sample",
+        "filename": "Grid_Voltage_Sample.kicad_sch",
+        "name": "Grid_Voltage_Sample",
         "uuid": "f3679361-78c5-4d28-b3bd-4cb37d63364f"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR6,#PWR8-18,#PWR40-42,#PWR48-53,#PWR83-85,C32-33,C37-42,D4-7,R8-21,R67-74,TR3-6,U2-3,U11-12",
     "variants": []
   },
   "sheets": [
-      [
-        "f3679361-78c5-4d28-b3bd-4cb37d63364f",
-        "Grid_VI_Sample"
-      ],
-      [
-        "5992ca20-36f6-483d-914e-93282a44406c",
-        "Bias"
-      ],
-      [
-        "677ba312-7ddc-462d-88e1-1c0c0d54af08",
-        "Sample4"
-      ],
-      [
-        "c570c82c-368b-4db8-837a-1cea2ee0a223",
-        "Sample3"
-      ],
-      [
-        "e1bb3d0c-2563-4458-bbcb-8cd619fcad1f",
-        "Sample2"
-      ]
+    [
+      "5992ca20-36f6-483d-914e-93282a44406c",
+      "Bias"
     ],
+    [
+      "e1bb3d0c-2563-4458-bbcb-8cd619fcad1f",
+      "Sample2"
+    ],
+    [
+      "836b06ae-3dc2-40a5-8964-eca4719259d1",
+      "Sample3"
+    ],
+    [
+      "88873ca7-aec1-4fa4-9c5e-6bed548f2914",
+      "Sample4"
+    ],
+    [
+      "f3679361-78c5-4d28-b3bd-4cb37d63364f",
+      "Grid_Voltage_Sample"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

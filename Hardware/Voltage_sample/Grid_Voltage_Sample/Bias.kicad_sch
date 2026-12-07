@@ -879,22 +879,22 @@
 		)
 	)
 	(junction
-		(at 135.89 95.25)
+		(at 163.83 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3cfbe87f-7e8a-4970-9266-a6fa4994d7b5")
+		(uuid "abc33ba9-d767-4e3f-8f00-b6e34b4eb0c6")
 	)
 	(junction
 		(at 135.89 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "55891e4b-e95a-4ee7-b243-ae5df59f6e5f")
+		(uuid "acab1395-29c8-4939-a97d-50419325c84a")
 	)
 	(junction
-		(at 163.83 97.79)
+		(at 135.89 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "abc33ba9-d767-4e3f-8f00-b6e34b4eb0c6")
+		(uuid "b30bf5d2-6d34-4f83-b9b0-ca5d43d296fc")
 	)
 	(wire
 		(pts
@@ -958,13 +958,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 95.25) (xy 135.89 95.25)
+			(xy 135.89 95.25) (xy 143.51 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d535a494-a87f-43d5-9aef-274b0a3ebad2")
+		(uuid "d23bd7ce-f1ee-48bd-b2f5-c46172c03982")
 	)
 	(wire
 		(pts
@@ -978,7 +978,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 95.25) (xy 143.51 95.25)
+			(xy 130.81 95.25) (xy 135.89 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1033,7 +1033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22f0e2a4-7af9-45f9-bec9-994db3522816")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR086"
 			(at 186.69 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1103,6 +1103,12 @@
 					(unit 1)
 				)
 			)
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1117,8 +1123,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "24cc1afa-8028-4f2b-b88a-fb41cc4a6072")
-		(property "Reference" "#PWR036"
+		(uuid "4eb957d1-ec72-41be-9524-42d803f074cb")
+		(property "Reference" "#PWR085"
 			(at 186.69 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1173,191 +1179,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d36fbe7-d682-4627-ba0a-1adddd75202c")
+			(uuid "136cb5f6-8402-464a-881e-2a2e390e92ad")
 		)
 		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
 					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 135.89 91.44 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "271e4bd8-cf8c-428a-a29e-2959b0882a2e")
-		(property "Reference" "R19"
-			(at 138.176 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 138.176 88.646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 136.906 91.186 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 135.89 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f10b8559-a4ee-4c53-b96a-d2164d58667c")
-		)
-		(pin "1"
-			(uuid "5551895a-fa61-4b5f-9452-10a4e7e82c54")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
-					(reference "R64")
-					(unit 1)
-				)
-			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 153.67 107.95 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f0a5d93-d443-4ec6-b862-4344b7e82af6")
-		(property "Reference" "#PWR06"
-			(at 153.67 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 153.67 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 153.67 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d07f9b8e-4e7e-44d8-b739-7b0029fc1ee5")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -1375,7 +1202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79f8439f-6d2f-4c7e-8082-401279bdf276")
-		(property "Reference" "U2"
+		(property "Reference" "U10"
 			(at 160.528 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1489,11 +1316,18 @@
 					(unit 1)
 				)
 			)
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "U10")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 186.69 97.79 0)
+		(lib_id "Device:R_US")
+		(at 135.89 91.44 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1501,10 +1335,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "82d4e399-3d49-4691-b712-9c411fb83858")
-		(property "Reference" "C27"
-			(at 190.5 96.5199 0)
+		(uuid "8695116f-8b99-4798-bb20-15ce369739dd")
+		(property "Reference" "R73"
+			(at 138.176 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1514,8 +1347,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
-			(at 190.5 99.0599 0)
+		(property "Value" "10K"
+			(at 138.176 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1525,8 +1358,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 187.6552 101.6 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 136.906 91.186 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1537,7 +1370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 97.79 0)
+			(at 135.89 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1547,8 +1380,90 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 186.69 97.79 0)
+		(property "Description" "Resistor, US symbol"
+			(at 135.89 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e8f4d772-eda3-4cec-b533-6588381d84db")
+		)
+		(pin "1"
+			(uuid "b1b236f4-589b-49a8-b172-3d941057f998")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 153.67 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89ed74f1-7125-44de-884f-3cb7fe5b8198")
+		(property "Reference" "#PWR084"
+			(at 153.67 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 153.67 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1559,21 +1474,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "78d592f3-09bd-4f1c-9255-0a6c8dafd8a3")
-		)
-		(pin "2"
-			(uuid "dd2a6013-cc9b-47aa-a985-96ca6b040204")
+			(uuid "c4534b73-d13a-4715-a7c0-6e68939fca8c")
 		)
 		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
-					(reference "C41")
-					(unit 1)
-				)
-			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "C27")
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -1592,7 +1498,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cc996f0-b5b7-4fc9-9009-13cf377c81c5")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR081"
 			(at 135.89 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1662,91 +1568,9 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 135.89 99.06 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8da63b2b-2478-4c62-9ab5-70e100c8d38c")
-		(property "Reference" "R20"
-			(at 138.176 98.806 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 138.176 96.266 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 136.906 98.806 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 135.89 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d125296a-1e6b-486b-bf25-4f3d2bc12346")
-		)
-		(pin "1"
-			(uuid "73fbeb51-85cf-425c-95b0-7dd71133cd25")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
-					(reference "R65")
-					(unit 1)
-				)
-			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "R20")
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -1765,7 +1589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4e9a19c-bc0c-4dd5-bced-8eec2ded6e17")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR082"
 			(at 135.89 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -1835,6 +1659,94 @@
 					(unit 1)
 				)
 			)
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 186.69 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a66526a6-3139-4573-8d8e-6ef36e9f0716")
+		(property "Reference" "C41"
+			(at 190.5 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 190.5 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 187.6552 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 186.69 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bef433a-d42f-4bc5-ac66-e36939c6eb0b")
+		)
+		(pin "2"
+			(uuid "aca6c3d1-b4b9-4598-8b08-452c017f9eed")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "C41")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1849,8 +1761,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c99fe2e9-e075-4a42-9085-998d9c639dc6")
-		(property "Reference" "#PWR05"
+		(uuid "c7855a9b-40e6-4623-81a6-ef24edd56341")
+		(property "Reference" "#PWR083"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1905,18 +1817,94 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c3bfd1a-e4e0-47a3-9150-45bcc2df2f64")
+			(uuid "13e4eeb5-7b79-4097-9daa-8df0f21d8b74")
 		)
 		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
 					(reference "#PWR083")
 					(unit 1)
 				)
 			)
-			(project "Voltage"
-				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
-					(reference "#PWR05")
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 135.89 99.06 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfa46125-f735-40ce-b809-4c25b9f9bf58")
+		(property "Reference" "R74"
+			(at 138.176 98.806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 138.176 96.266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 136.906 98.806 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 135.89 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b7152b85-a108-479a-9523-3c6ef1beb3bd")
+		)
+		(pin "1"
+			(uuid "156ce4cf-1d26-4499-a5d6-40ddf794a522")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -1933,7 +1921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5fc4c9e-c37f-4f77-8557-73185bfb4cb1")
-		(property "Reference" "C6"
+		(property "Reference" "C31"
 			(at 125.476 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2004,6 +1992,12 @@
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "C31")
 					(unit 1)
 				)
 			)
