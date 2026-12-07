@@ -37,7 +37,7 @@
   (pad "2" thru_hole oval (at -2.5 3.6) (size 2.9 2.9) (drill 1.9) (layers "*.Cu" "*.Mask") (uuid "957f5aaa-37bb-4035-a35e-20b5712ae7bc"))
   (pad "3" thru_hole oval (at 2.499868 3.6) (size 2.9 2.9) (drill 1.9) (layers "*.Cu" "*.Mask") (uuid "05adf519-9eac-4596-8bed-2e8b180cdb29"))
   (pad "4" thru_hole oval (at 2.499868 -3.6) (size 2.9 2.9) (drill 1.9) (layers "*.Cu" "*.Mask") (uuid "5d6c38aa-c210-4ffc-90a3-20a43c360b84"))
-  (model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+  (model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
     (offset (xyz -0.000127 0 1.8))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

@@ -878,7 +878,7 @@
 			(uuid "6fc9cdd1-174d-4953-a28c-2f53ce5e5621")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -3832,7 +3832,7 @@
 			(uuid "ee55447f-ebef-4348-85e7-9969394d81d9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -4274,7 +4274,7 @@
 			(uuid "23d6e467-bff2-4dc0-8322-200fb7b2f40a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -8932,7 +8932,7 @@
 			(uuid "80a5d6ee-7cbb-4e38-9370-2494e950cef5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -12439,7 +12439,7 @@
 			(uuid "68f9c337-f8f5-4321-976d-3e8ffbb9428b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13042,7 +13042,7 @@
 			(uuid "3c8a99a5-6d23-4a23-9f46-8f4e5b01a5fa")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -16948,7 +16948,7 @@
 			(uuid "3202749c-a6a7-45e2-a311-6fc68fcf659e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -17988,7 +17988,7 @@
 			(uuid "5af39a28-0892-4293-bed1-e1c91336fcf4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/T44001.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/T44001.wrl"
 			(offset
 				(xyz -0.000127 0 1.8)
 			)
@@ -19375,7 +19375,7 @@
 			(uuid "ea24c579-4ffe-46eb-ab22-fce963c46302")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20665,7 +20665,7 @@
 			(uuid "3eaa9ad6-09d9-421a-a515-bda99c5ed75a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
+		(model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

@@ -8536,7 +8536,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Bias.kicad_sch"
+		(property "Sheetfile" "../shared/sheets/Bias.kicad_sch"
 			(at 64.77 36.7796 0)
 			(show_name no)
 			(do_not_autoplace no)

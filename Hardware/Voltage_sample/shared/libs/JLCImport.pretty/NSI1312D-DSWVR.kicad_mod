@@ -36,7 +36,7 @@
   (pad "7" smd oval (at -0.635 -5.45) (size 0.6 1.8) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "9490d6f7-67e5-4675-bd11-f735ab8d8c18"))
   (pad "6" smd oval (at 0.635 -5.45) (size 0.6 1.8) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "04dfa8c4-a408-43c6-91b5-55bf3f2b70f6"))
   (pad "5" smd oval (at 1.905 -5.45) (size 0.6 1.8) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "67b9a993-6c9a-448e-b528-9fcbc93b2cff"))
-  (model "${KIPRJMOD}/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
+  (model "${KIPRJMOD}/../shared/libs/JLCImport.3dshapes/NSI1312D-DSWVR.wrl"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 -90))
