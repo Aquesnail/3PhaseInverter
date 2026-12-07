@@ -741,7 +741,7 @@
         "uuid": "2fab744c-159d-4ede-953d-ca7b911d1f2a"
       }
     ],
-    "used_designators": "#PWR1-39,C1-29,Grid_GND1,INA1-2,INB1-2,INC1-2,J1-22,L1,LLL1-2,OUTA1,OUTB1,OUTC1,PE_GND1,R1-66,U1-9",
+    "used_designators": "#PWR1-86,C1-41,D4-11,Grid_GND1,INA1-2,INB1-2,INC1-2,J1-22,L1-2,LLL1-2,Net_Inductor1-3,OUTA1,OUTB1-7,OUTC1,PE_GND1,R1-126,TR3-10,U1-17",
     "variants": []
   },
   "sheets": [
@@ -770,8 +770,20 @@
       "Voltage_Current"
     ],
     [
-      "dd88d81e-7d98-4aa8-9197-350b768eed84",
-      "Sample"
+      "c570c82c-368b-4db8-837a-1cea2ee0a223",
+      "Sample3"
+    ],
+    [
+      "677ba312-7ddc-462d-88e1-1c0c0d54af08",
+      "Sample4"
+    ],
+    [
+      "e1bb3d0c-2563-4458-bbcb-8cd619fcad1f",
+      "Sample2"
+    ],
+    [
+      "5992ca20-36f6-483d-914e-93282a44406c",
+      "Bias"
     ]
   ],
   "text_variables": {},

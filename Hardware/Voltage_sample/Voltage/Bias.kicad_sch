@@ -1088,9 +1088,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a4b45ee-19e3-437b-8773-05603606e1b0")
+			(uuid "a58cc2fc-c538-468a-9b89-3b6150971691")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR037")
@@ -1167,9 +1173,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "af8f027a-8872-471c-8b2b-0cf6210f2bec")
+			(uuid "2d36fbe7-d682-4627-ba0a-1adddd75202c")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR036")
@@ -1246,12 +1258,18 @@
 			)
 		)
 		(pin "2"
-			(uuid "9aa067d3-e418-437e-a45c-4742cd1f4a13")
+			(uuid "f10b8559-a4ee-4c53-b96a-d2164d58667c")
 		)
 		(pin "1"
-			(uuid "f136d5fc-6b36-4e6c-853c-198ef66f741f")
+			(uuid "5551895a-fa61-4b5f-9452-10a4e7e82c54")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "R64")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "R19")
@@ -1328,9 +1346,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3123490-ad7d-4b16-97af-952e8960203a")
+			(uuid "d07f9b8e-4e7e-44d8-b739-7b0029fc1ee5")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR06")
@@ -1438,21 +1462,27 @@
 			)
 		)
 		(pin "2"
-			(uuid "8ebfd4e4-47a3-4469-be57-20980c36ad81")
+			(uuid "bb34b2ff-fe20-4a93-82e6-d4618a501b8b")
 		)
 		(pin "3"
-			(uuid "1863419d-fec2-4e69-a2f5-2a760ba7b71b")
+			(uuid "6c396bb1-c91c-422a-8b37-5adf67f84112")
 		)
 		(pin "4"
-			(uuid "ef90245a-9171-46ad-b7f4-fb082b29a55d")
+			(uuid "3d6e7d5b-fd2e-4d95-a594-2d4caebf4e26")
 		)
 		(pin "5"
-			(uuid "781c54c4-7ac5-4734-ba39-d589ed5ec307")
+			(uuid "f86ef309-26ab-47b6-b12e-c7beab190b8d")
 		)
 		(pin "1"
-			(uuid "9e310115-1bea-47a2-b45b-619e591c6d0a")
+			(uuid "650b6782-bacc-4b0c-8671-b3f7d9657d80")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "U10")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "U2")
@@ -1529,12 +1559,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "75379e1e-5805-45e0-bff1-6e150f4a64bb")
+			(uuid "78d592f3-09bd-4f1c-9255-0a6c8dafd8a3")
 		)
 		(pin "2"
-			(uuid "7b1053f4-b081-4f32-82b3-de41772b95f1")
+			(uuid "dd2a6013-cc9b-47aa-a985-96ca6b040204")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "C41")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "C27")
@@ -1611,9 +1647,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "85ac668f-e205-4c47-b9d1-4c16861bc6fe")
+			(uuid "4d204be6-42d1-42bc-a97c-6ffb99f31de3")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR08")
@@ -1690,12 +1732,18 @@
 			)
 		)
 		(pin "2"
-			(uuid "f560f390-5a8a-4f1b-b9e3-39fb308055a1")
+			(uuid "d125296a-1e6b-486b-bf25-4f3d2bc12346")
 		)
 		(pin "1"
-			(uuid "123d2e87-ff83-4a65-865d-17db47eaec9e")
+			(uuid "73fbeb51-85cf-425c-95b0-7dd71133cd25")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "R65")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "R20")
@@ -1772,9 +1820,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b95461ec-e6fd-4358-92bc-d55aa0672a29")
+			(uuid "d2f299c7-f685-424f-81c3-cc4b9daa8084")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR07")
@@ -1851,9 +1905,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "ab59438d-ac21-46f4-8a4f-5e079af209fb")
+			(uuid "8c3bfd1a-e4e0-47a3-9150-45bcc2df2f64")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "#PWR05")
@@ -1929,12 +1989,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "519f112b-406a-4f82-a74e-8fa8454756d6")
+			(uuid "35dc835f-7dc2-45db-bc3c-63a4e990afbf")
 		)
 		(pin "2"
-			(uuid "cb1c69f4-4d64-4bb3-9530-2aa6c9cf4f57")
+			(uuid "12092520-6c34-4da3-b65a-f9fecc09d066")
 		)
 		(instances
+			(project "Voltage"
+				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a/5992ca20-36f6-483d-914e-93282a44406c"
+					(reference "C31")
+					(unit 1)
+				)
+			)
 			(project "Voltage"
 				(path "/8d026c0e-9417-4a36-9577-aa9e341c7f88/9279da55-c3c2-4f20-a917-cea4af25cd90"
 					(reference "C6")
