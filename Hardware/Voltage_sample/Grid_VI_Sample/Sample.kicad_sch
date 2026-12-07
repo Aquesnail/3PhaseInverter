@@ -2745,7 +2745,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "D2")
 					(unit 1)
@@ -2835,7 +2835,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR03")
 					(unit 1)
@@ -3011,7 +3011,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R6")
 					(unit 1)
@@ -3133,7 +3133,7 @@
 					(unit 3)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "U1")
 					(unit 3)
@@ -3422,7 +3422,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR07")
 					(unit 1)
@@ -3598,7 +3598,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R4")
 					(unit 1)
@@ -3718,7 +3718,7 @@
 					(unit 2)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "U1")
 					(unit 2)
@@ -3809,7 +3809,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R5")
 					(unit 1)
@@ -3901,7 +3901,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "TR1")
 					(unit 1)
@@ -4022,7 +4022,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "U1")
 					(unit 1)
@@ -4112,7 +4112,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR02")
 					(unit 1)
@@ -4203,7 +4203,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R7")
 					(unit 1)
@@ -4409,7 +4409,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR04")
 					(unit 1)
@@ -4584,7 +4584,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R1")
 					(unit 1)
@@ -4688,7 +4688,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "D3")
 					(unit 1)
@@ -4779,7 +4779,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R2")
 					(unit 1)
@@ -4877,7 +4877,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "TR2")
 					(unit 1)
@@ -5082,7 +5082,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR01")
 					(unit 1)
@@ -5173,7 +5173,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "R3")
 					(unit 1)
@@ -5264,7 +5264,7 @@
 					(unit 1)
 				)
 			)
-			(project "halfbridge"
+			(project "Grid_VI_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f/dd88d81e-7d98-4aa8-9197-350b768eed84"
 					(reference "#PWR05")
 					(unit 1)

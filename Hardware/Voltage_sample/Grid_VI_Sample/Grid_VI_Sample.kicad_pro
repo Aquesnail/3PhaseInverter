@@ -505,7 +505,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "HalfBridge.kicad_pro",
+    "filename": "Grid_VI_Sample.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -582,7 +582,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "HalfBridge.csv",
+    "bom_export_filename": "Grid_VI_Sample.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -731,8 +731,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "HalfBridge.kicad_sch",
-        "name": "HalfBridge",
+        "filename": "Grid_VI_Sample.kicad_sch",
+        "name": "Grid_VI_Sample",
         "uuid": "f3679361-78c5-4d28-b3bd-4cb37d63364f"
       }
     ],
@@ -742,7 +742,7 @@
   "sheets": [
       [
         "f3679361-78c5-4d28-b3bd-4cb37d63364f",
-        "HalfBridge"
+        "Grid_VI_Sample"
       ],
       [
         "5992ca20-36f6-483d-914e-93282a44406c",
