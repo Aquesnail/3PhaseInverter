@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -569,7 +569,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../",
+      "plot": "./",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -736,7 +736,7 @@
         "uuid": "f3679361-78c5-4d28-b3bd-4cb37d63364f"
       }
     ],
-    "used_designators": "#PWR6,#PWR8-18,#PWR40-42,#PWR48-53,#PWR83-85,C32-33,C37-42,D4-7,R8-21,R67-74,TR3-6,U2-3,U11-12",
+    "used_designators": "#PWR6,#PWR8-18,#PWR40-42,#PWR48-63,#PWR83-85,#PWR87-95,C32-33,C37-45,D1-2,D4-7,J21-30,L3,LLL2,Net_Inductor2-3,R8-21,R67-80,TR1-6,U2-3,U11-12,U17",
     "variants": []
   },
   "sheets": [

@@ -5,187 +5,6 @@
 	(uuid "f3679361-78c5-4d28-b3bd-4cb37d63364f")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Pin"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Pin_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_01x04_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1824,6 +1643,24 @@
 			)
 			(symbol "Net_Inductor_1_1"
 				(pin input line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
 					(at 12.7 0 180)
 					(length 2.54)
 					(name "2"
@@ -1833,25 +1670,7 @@
 							)
 						)
 					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2671,10 +2490,22 @@
 		(uuid "29a7cc51-65de-4501-bc16-3d81f752cfb2")
 	)
 	(junction
+		(at 152.4 133.5052)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cc56d54-464e-46f2-8465-281aed2a627c")
+	)
+	(junction
 		(at 148.59 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d944cd8-38be-4526-b666-0c49000cc782")
+	)
+	(junction
+		(at 52.07 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ec90c44-eb1d-4291-820d-37b98fae8823")
 	)
 	(junction
 		(at 151.13 46.99)
@@ -2683,10 +2514,10 @@
 		(uuid "3415d391-c534-46cd-b510-b0eeacab9249")
 	)
 	(junction
-		(at 62.23 46.99)
+		(at 195.58 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "50a338a1-b2d5-4615-a7a1-2e67b2f4a75d")
+		(uuid "4c5131fb-8c34-4636-8e5a-3717932c5e56")
 	)
 	(junction
 		(at 99.06 46.99)
@@ -2695,10 +2526,46 @@
 		(uuid "548451d8-39a0-4d22-81b1-139144908fbd")
 	)
 	(junction
+		(at 62.23 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e0f7a5e-b84f-428d-a4e4-ae5b14156a6d")
+	)
+	(junction
+		(at 154.94 133.5052)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64991e72-f100-4b6f-95b0-ae0b7183c711")
+	)
+	(junction
+		(at 52.07 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6723c479-9cf9-4914-a7ce-7f7bb2570224")
+	)
+	(junction
 		(at 99.06 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "681dc3ad-5882-4829-97b7-7faeff95de63")
+	)
+	(junction
+		(at 52.07 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69be3456-0969-474d-84f9-0f037e78c8ad")
+	)
+	(junction
+		(at 195.58 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bce6864-1c38-4125-acab-c01888cbeb36")
+	)
+	(junction
+		(at 62.23 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8078e1bd-bd06-4875-b333-82a6428ce704")
 	)
 	(junction
 		(at 111.76 46.99)
@@ -2731,6 +2598,12 @@
 		(uuid "ce234a7d-e161-4c31-a29f-11a745d3dd05")
 	)
 	(junction
+		(at 195.58 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfc47ea4-2cbd-43af-b810-a352c76443ff")
+	)
+	(junction
 		(at 151.13 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2761,12 +2634,6 @@
 		(uuid "e3861436-286b-493e-b7f9-e54a7249cc37")
 	)
 	(junction
-		(at 62.23 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0aef1ca-f544-45e2-8724-4f89998c7ebc")
-	)
-	(junction
 		(at 185.42 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2794,13 +2661,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 114.3) (xy 209.55 114.3)
+			(xy 135.89 133.35) (xy 135.89 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04444069-f212-432f-a18c-80b6427fe57a")
+		(uuid "002922c0-01ca-49b3-85ee-8434eccf2e67")
+	)
+	(wire
+		(pts
+			(xy 152.4 133.35) (xy 152.4 133.5052)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d18ea4a-4ad7-45b5-9598-47808eef283f")
 	)
 	(wire
 		(pts
@@ -2831,6 +2708,16 @@
 			(type default)
 		)
 		(uuid "21d61c0d-f9e1-463f-9361-8b56b64d97e1")
+	)
+	(wire
+		(pts
+			(xy 185.42 97.79) (xy 195.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "243f6605-7a1b-4116-a8fd-32a46f856f76")
 	)
 	(wire
 		(pts
@@ -2884,6 +2771,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 97.79) (xy 62.23 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f9e674-56cf-4204-b95a-bd9b8aae2944")
+	)
+	(wire
+		(pts
 			(xy 185.42 96.52) (xy 185.42 99.06)
 		)
 		(stroke
@@ -2891,16 +2788,6 @@
 			(type default)
 		)
 		(uuid "2c6cb752-9347-4fdd-9d2d-0d9524171441")
-	)
-	(wire
-		(pts
-			(xy 52.07 45.72) (xy 52.07 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "336c7f64-c990-4a44-9188-903998192e35")
 	)
 	(wire
 		(pts
@@ -2931,6 +2818,16 @@
 			(type default)
 		)
 		(uuid "3461bc3e-24f9-4a8d-9720-c5102cf76da3")
+	)
+	(wire
+		(pts
+			(xy 52.07 73.66) (xy 62.23 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c7a08e-53b9-4263-8047-6bc0e563d01a")
 	)
 	(wire
 		(pts
@@ -3014,6 +2911,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 97.79) (xy 52.07 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c34be86-caa4-464c-b84d-ed822bbfe22e")
+	)
+	(wire
+		(pts
 			(xy 140.97 153.67) (xy 140.97 154.94)
 		)
 		(stroke
@@ -3034,6 +2941,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 133.5052) (xy 152.4 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "534f4852-e522-4326-8591-e3aaff142020")
+	)
+	(wire
+		(pts
 			(xy 228.6 129.54) (xy 220.98 129.54)
 		)
 		(stroke
@@ -3041,6 +2958,16 @@
 			(type default)
 		)
 		(uuid "53cae3b8-d0e6-40b6-b29c-5918ea8dc42c")
+	)
+	(wire
+		(pts
+			(xy 52.07 46.99) (xy 52.07 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "550a7dd4-b464-49d8-8cd5-422ed91d0116")
 	)
 	(wire
 		(pts
@@ -3054,6 +2981,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 45.72) (xy 52.07 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5988cf29-456a-4dc3-bfed-d15070fadd84")
+	)
+	(wire
+		(pts
 			(xy 148.59 97.79) (xy 148.59 101.6)
 		)
 		(stroke
@@ -3064,7 +3001,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 45.72) (xy 195.58 48.26)
+			(xy 195.58 45.72) (xy 195.58 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3081,6 +3018,16 @@
 			(type default)
 		)
 		(uuid "5d7acf61-07f3-466b-9383-c4fee6b4aebe")
+	)
+	(wire
+		(pts
+			(xy 133.35 133.35) (xy 133.35 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dc5238e-d639-46d6-a868-cf0ac7a8cd36")
 	)
 	(wire
 		(pts
@@ -3134,6 +3081,26 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 133.35) (xy 154.94 133.5052)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b70cc5b-573f-4845-8158-28be43854478")
+	)
+	(wire
+		(pts
+			(xy 52.07 46.99) (xy 62.23 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b72fffc-0372-4366-b554-739e89d1bf49")
+	)
+	(wire
+		(pts
 			(xy 228.6 114.3) (xy 220.98 114.3)
 		)
 		(stroke
@@ -3154,13 +3121,23 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 96.52) (xy 52.07 99.06)
+			(xy 52.07 96.52) (xy 52.07 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "77e4cff5-1d88-428e-97b7-0bfc98ee60cd")
+	)
+	(wire
+		(pts
+			(xy 195.58 73.66) (xy 195.58 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78cb85fc-485f-4444-bc46-234996467049")
 	)
 	(wire
 		(pts
@@ -3174,6 +3151,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 97.79) (xy 195.58 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8a19f7-93bf-492b-94ca-88bfb32b7ca4")
+	)
+	(wire
+		(pts
 			(xy 166.37 46.99) (xy 166.37 68.58)
 		)
 		(stroke
@@ -3181,6 +3168,16 @@
 			(type default)
 		)
 		(uuid "80c545e0-4369-4092-894c-998baebf963b")
+	)
+	(wire
+		(pts
+			(xy 62.23 46.99) (xy 62.23 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86272081-cc9f-4776-ab3c-a7cf71b816f5")
 	)
 	(wire
 		(pts
@@ -3234,16 +3231,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 132.08) (xy 209.55 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9673c649-b21f-4c6b-80d1-453ccc2f08dd")
-	)
-	(wire
-		(pts
 			(xy 151.13 157.48) (xy 151.13 154.94)
 		)
 		(stroke
@@ -3284,16 +3271,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 45.72) (xy 62.23 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a19763e5-0685-441b-a965-60fc77be6083")
-	)
-	(wire
-		(pts
 			(xy 133.35 97.79) (xy 148.59 97.79)
 		)
 		(stroke
@@ -3301,6 +3278,16 @@
 			(type default)
 		)
 		(uuid "a4868789-2ec7-4c1a-8190-bd5e75b04686")
+	)
+	(wire
+		(pts
+			(xy 118.11 133.35) (xy 118.11 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5dc05f1-028a-447e-9724-fa9ac91b37e3")
 	)
 	(wire
 		(pts
@@ -3324,13 +3311,23 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 96.52) (xy 195.58 99.06)
+			(xy 195.58 96.52) (xy 195.58 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "af595d56-249c-43e4-ba83-6f0578a1ad91")
+	)
+	(wire
+		(pts
+			(xy 62.23 45.72) (xy 62.23 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b10d68ea-fddd-4a53-b533-e5262e8c8639")
 	)
 	(wire
 		(pts
@@ -3354,6 +3351,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 46.99) (xy 195.58 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e3e7f5-d883-4c0f-8e1c-881521ba1a70")
+	)
+	(wire
+		(pts
 			(xy 151.13 143.51) (xy 151.13 146.05)
 		)
 		(stroke
@@ -3364,16 +3371,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 120.65) (xy 209.55 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9428d8f-b02e-4801-9ccf-f3a377b14c8d")
-	)
-	(wire
-		(pts
 			(xy 151.13 46.99) (xy 151.13 101.6)
 		)
 		(stroke
@@ -3381,6 +3378,16 @@
 			(type default)
 		)
 		(uuid "bcee4199-149a-498c-8752-cc049ced50ad")
+	)
+	(wire
+		(pts
+			(xy 115.57 133.35) (xy 115.57 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bddf44e3-8176-453d-95f1-0f430c5a2198")
 	)
 	(wire
 		(pts
@@ -3404,13 +3411,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 123.19) (xy 209.55 123.19)
+			(xy 185.42 73.66) (xy 195.58 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c503f3dc-c587-4fc1-9cd8-1f6a488c43fa")
+		(uuid "c3342fb5-6551-47b8-b07b-e593791266d9")
 	)
 	(wire
 		(pts
@@ -3444,13 +3451,23 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 72.39) (xy 52.07 74.93)
+			(xy 52.07 72.39) (xy 52.07 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cbee9fc2-917e-49b2-ad0d-7f4159c27111")
+	)
+	(wire
+		(pts
+			(xy 154.94 133.5052) (xy 154.94 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfef893c-9b7d-4054-b0a7-019df8ae909f")
 	)
 	(wire
 		(pts
@@ -3464,7 +3481,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 72.39) (xy 195.58 74.93)
+			(xy 195.58 72.39) (xy 195.58 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3481,6 +3498,16 @@
 			(type default)
 		)
 		(uuid "d56c464e-f848-4af7-88a9-ea55493173be")
+	)
+	(wire
+		(pts
+			(xy 52.07 97.79) (xy 62.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df35a4bf-01c3-4299-ba3e-fb4745d8976c")
 	)
 	(wire
 		(pts
@@ -3534,16 +3561,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 129.54) (xy 209.55 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e75083aa-b25e-47ea-9622-b0825507a20f")
-	)
-	(wire
-		(pts
 			(xy 173.99 157.48) (xy 173.99 151.13)
 		)
 		(stroke
@@ -3564,13 +3581,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 111.76) (xy 209.55 111.76)
+			(xy 185.42 46.99) (xy 195.58 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4d43b2d-62b0-4d1f-b74a-af620d73ea7d")
+		(uuid "ebbf040c-532b-4e99-9b67-a9253f182f02")
 	)
 	(wire
 		(pts
@@ -3584,7 +3601,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 96.52) (xy 62.23 99.06)
+			(xy 62.23 96.52) (xy 62.23 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3601,6 +3618,16 @@
 			(type default)
 		)
 		(uuid "f91bcb9b-1c22-4338-9954-b5704978f7e7")
+	)
+	(wire
+		(pts
+			(xy 52.07 73.66) (xy 52.07 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdb703fa-edca-4437-a662-958e886d1bd6")
 	)
 	(wire
 		(pts
@@ -3631,6 +3658,16 @@
 			(type default)
 		)
 		(uuid "ffb0f21a-e3ca-4608-b072-8d54c42d1037")
+	)
+	(label "CA-"
+		(at 152.4 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f090805-ad93-4363-adae-81390b3ebcfa")
 	)
 	(label "BC+"
 		(at 220.98 153.67 0)
@@ -3682,16 +3719,6 @@
 		)
 		(uuid "40c9ba20-c331-46c6-9c5b-e084aaaa251a")
 	)
-	(label "ISO_VAC"
-		(at 198.12 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e88c4df-a395-4e3d-93d3-64dcabf748a2")
-	)
 	(label "AB-"
 		(at 220.98 140.97 0)
 		(effects
@@ -3712,35 +3739,15 @@
 		)
 		(uuid "65a025f8-f223-401f-874c-81a759caf43d")
 	)
-	(label "ISO_VAB"
-		(at 198.12 111.76 0)
+	(label "CA+"
+		(at 154.94 139.7 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6932cddd-9583-4da0-857b-bb8cee598067")
-	)
-	(label "IGNDAB"
-		(at 198.12 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8c8a6368-c7d3-4f62-b239-130a7d527cd2")
-	)
-	(label "ISO_VBC"
-		(at 198.12 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "906eefb0-23f2-4428-bd00-c067962b0aaf")
+		(uuid "9ee52f33-e109-4b9b-adcf-11bd14985619")
 	)
 	(label "BC+"
 		(at 220.98 127 0)
@@ -3762,15 +3769,25 @@
 		)
 		(uuid "a7ee2821-7ea5-47a5-bd16-5e4baba181e4")
 	)
-	(label "IGNDBC"
-		(at 198.12 123.19 0)
+	(label "BC-"
+		(at 133.35 139.7 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b11e844d-0f6d-4419-9ce0-084b1dd07306")
+		(uuid "a7fe521d-e23b-4657-8407-e9b06c4f9899")
+	)
+	(label "AB-"
+		(at 115.57 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6a90f0e-1307-4854-8fe1-b8449c0e81c8")
 	)
 	(label "N_Point"
 		(at 99.06 107.95 0)
@@ -3802,16 +3819,6 @@
 		)
 		(uuid "c8409c00-5a87-4313-b780-30cf335aa2a7")
 	)
-	(label "IGNDAC"
-		(at 198.12 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cab1cddd-3f1d-4550-a977-6290399a3579")
-	)
 	(label "CA+"
 		(at 220.98 146.05 0)
 		(effects
@@ -3832,6 +3839,16 @@
 		)
 		(uuid "db521a86-9251-4a4b-9105-84cee6945d8b")
 	)
+	(label "AB+"
+		(at 118.11 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de49ea18-f8e5-4ead-91e6-100a88c8d855")
+	)
 	(label "N_Point"
 		(at 99.06 57.15 0)
 		(effects
@@ -3841,6 +3858,16 @@
 			(justify left bottom)
 		)
 		(uuid "f9a52284-44b9-486b-aaf7-044e6c25d65f")
+	)
+	(label "BC+"
+		(at 135.89 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbe1da46-3d08-4e7c-a815-0df304b66581")
 	)
 	(symbol
 		(lib_id "power:GNDA")
@@ -4123,7 +4150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "JLCImport:Net_Inductor_S"
 			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4156,7 +4183,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "2"
 			(uuid "ec1a8036-ee09-48fa-ac0d-449e89ad0c11")
 		)
 		(pin "1"
@@ -4172,6 +4199,97 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "Net_Inductor1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:3Ph_Com_L")
+		(at 172.72 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11d5e81c-9edd-411a-9122-2434346d051e")
+		(property "Reference" "LLL2"
+			(at 174.629 81.788 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1mH"
+			(at 169.672 81.788 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:3Ph_Com_L"
+			(at 172.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f383c661-63f4-4f4f-a7f0-3c53b07781ca")
+		)
+		(pin "1"
+			(uuid "1508fe0c-ae17-43c0-ba07-e160d646a3b0")
+		)
+		(pin "5"
+			(uuid "cb825f72-02ff-4ea8-a188-6e319df4e350")
+		)
+		(pin "4"
+			(uuid "06bd8e64-0971-451c-85e1-fab82cd1a450")
+		)
+		(pin "3"
+			(uuid "b6fc3d0a-ee83-4087-97e6-6b3d9ebf69c4")
+		)
+		(pin "6"
+			(uuid "10b712ed-2f32-4106-846c-8031ce3378bc")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
+					(reference "LLL2")
 					(unit 1)
 				)
 			)
@@ -4297,92 +4415,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "INB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:Net_Inductor")
-		(at 74.93 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "19dd571d-80f8-4f00-bd2e-e54fcf85667b")
-		(property "Reference" "Net_Inductor3"
-			(at 74.93 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100uH"
-			(at 74.93 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "e7b473b7-844c-46ec-99b7-b1e6ddbd8e31")
-		)
-		(pin "1"
-			(uuid "2ff7518b-c303-424c-ba7f-bb1c4b4a30a0")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "Net_Inductor3")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "Net_Inductor3")
 					(unit 1)
 				)
 			)
@@ -4866,6 +4898,86 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:Net_Inductor")
+		(at 74.93 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d699410-5d3f-47bb-b7fc-e3d79bdc051b")
+		(property "Reference" "Net_Inductor3"
+			(at 74.93 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100uH"
+			(at 74.93 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:Net_Inductor_S"
+			(at 74.93 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7e6d2f1d-494b-4f92-ba53-d3b0b5a5f609")
+		)
+		(pin "1"
+			(uuid "3faad135-7cd2-47e9-87cb-83a9bc7f70b8")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
+					(reference "Net_Inductor3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 173.99 147.32 0)
 		(unit 1)
@@ -4942,94 +5054,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 214.63 111.76 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3a18635d-08c9-46a7-9820-564eecf1960d")
-		(property "Reference" "J16"
-			(at 217.932 108.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 213.868 108.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 214.63 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 214.63 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8cb0461b-a6a0-4d59-ae6e-c5d52a3746d2")
-		)
-		(pin "1"
-			(uuid "8dde0d16-5248-4c21-a788-df6a4129fbbc")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J16")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J16")
 					(unit 1)
 				)
 			)
@@ -5296,93 +5320,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 179.07 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4a60c406-eb33-4795-b961-35a114bb34e9")
-		(property "Reference" "J12"
-			(at 175.768 117.602 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 179.832 117.602 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
-			(at 179.07 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 179.07 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7a5303a5-5fd7-42fe-8c68-cfa7ef8bdd8d")
-		)
-		(pin "1"
-			(uuid "cb2ac425-0097-4afe-9971-a64d79eb0a75")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 223.52 116.84 270)
 		(unit 1)
@@ -5632,104 +5569,6 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:3Ph_Com_L")
-		(at 172.72 63.5 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a07dba9-29b9-4086-a1bc-07b3f8c81fc7")
-		(property "Reference" "LLL2"
-			(at 174.629 65.532 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1mH"
-			(at 169.672 65.532 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "JLCImport:3Ph_Com_L"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "909441bb-3539-46db-8490-298a78828a08")
-		)
-		(pin "1"
-			(uuid "3b8a97f0-2c8a-461e-a3dd-d15495b9059b")
-		)
-		(pin "5"
-			(uuid "aaf4f5e2-05a1-475f-8a3f-a8b3cbc9cb28")
-		)
-		(pin "4"
-			(uuid "29cc56a4-8591-4dfa-97c0-c6a728c2505d")
-		)
-		(pin "3"
-			(uuid "a38561b8-de26-472b-a1da-72671e7d11b3")
-		)
-		(pin "6"
-			(uuid "86583b29-b1bc-4cc2-afb0-e9673bc7496d")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "LLL2")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "LLL2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 173.99 157.48 0)
 		(unit 1)
@@ -5884,94 +5723,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 214.63 120.65 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b69da0a-fde6-4454-a0c8-8d841e5145ad")
-		(property "Reference" "J17"
-			(at 217.932 117.602 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 213.868 117.602 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 214.63 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 214.63 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "90b1aadc-410e-4020-a43f-2b9bdbbef47d")
-		)
-		(pin "1"
-			(uuid "f32f14d6-3b19-4a4d-8edd-9d3b44d4b28b")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J17")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -6227,93 +5978,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 179.07 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d431ce2-a127-4a2f-9e9f-7f455583700f")
-		(property "Reference" "J11"
-			(at 175.768 108.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 179.832 108.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
-			(at 179.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 179.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fe3e884d-0e34-4369-a000-944bdcceea8a")
-		)
-		(pin "1"
-			(uuid "3d2c06be-2b91-411c-9b9d-4c6ae2e4ff3e")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5VA")
 		(at 199.39 152.4 90)
 		(unit 1)
@@ -6518,94 +6182,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "OUTB6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 214.63 129.54 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "983bad0b-91fb-4ccf-8d05-9ed9b3557250")
-		(property "Reference" "J18"
-			(at 217.932 126.492 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 213.868 126.492 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 214.63 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 214.63 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9baf4dff-f185-48c0-9d80-914fec3993d1")
-		)
-		(pin "1"
-			(uuid "3fdf41d4-0b9b-468e-8400-d3e1ef4e742d")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J18")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -6849,7 +6425,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 212.09 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6904,93 +6480,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "J15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 179.07 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b7f71883-4cdc-43c5-927f-55f1fc0bfd0a")
-		(property "Reference" "J13"
-			(at 175.768 126.492 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 179.832 126.492 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
-			(at 179.07 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 179.07 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ffd7dd6b-f1e3-45e2-997c-81a453b316cd")
-		)
-		(pin "1"
-			(uuid "7c5ba6db-9a9e-4a06-990c-3d9acd036470")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "J13")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -7802,7 +7291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_GH_BM10B-GHS-TBT_1x10-1MP_P1.25mm_Vertical"
 			(at 233.68 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7875,6 +7364,86 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:Net_Inductor")
+		(at 74.93 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee495668-45ba-464c-a457-5e35a471bd01")
+		(property "Reference" "Net_Inductor2"
+			(at 74.93 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100uH"
+			(at 74.93 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:Net_Inductor_S"
+			(at 74.93 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e1af9f53-98c3-4f6f-bea5-5d1befe472a1")
+		)
+		(pin "1"
+			(uuid "3f6f664d-5984-43b8-90e4-b8a812229aee")
+		)
+		(instances
+			(project "Grid_Voltage_Sample"
+				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
+					(reference "Net_Inductor2")
 					(unit 1)
 				)
 			)
@@ -7960,92 +7529,6 @@
 			(project "Grid_Voltage_Sample"
 				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
 					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:Net_Inductor")
-		(at 74.93 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff2e84f6-202e-49ab-b636-aac196838d9b")
-		(property "Reference" "Net_Inductor2"
-			(at 74.93 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100uH"
-			(at 74.93 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "195f6596-c7bf-41d1-9813-8d238b764687")
-		)
-		(pin "1"
-			(uuid "92e514af-a5f2-4817-ad3c-f4ded3e3b55b")
-		)
-		(instances
-			(project "Voltage"
-				(path "/2fab744c-159d-4ede-953d-ca7b911d1f2a"
-					(reference "Net_Inductor2")
-					(unit 1)
-				)
-			)
-			(project "Grid_Voltage_Sample"
-				(path "/f3679361-78c5-4d28-b3bd-4cb37d63364f"
-					(reference "Net_Inductor2")
 					(unit 1)
 				)
 			)
@@ -8237,28 +7720,8 @@
 				(justify right)
 			)
 		)
-		(pin "IOUTN" input
-			(at 128.016 133.35 270)
-			(uuid "d94706a2-674f-448e-a402-d55a419bab73")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IOUTP" input
-			(at 130.556 133.35 270)
-			(uuid "7075b8b4-ed74-4587-b691-eb3f291869ca")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "VOUTN" input
-			(at 134.366 133.35 270)
+			(at 133.35 133.35 270)
 			(uuid "a35e1b0d-980f-44b2-ae1c-fa666f95f769")
 			(effects
 				(font
@@ -8268,7 +7731,7 @@
 			)
 		)
 		(pin "VOUTP" input
-			(at 136.906 133.35 270)
+			(at 135.89 133.35 270)
 			(uuid "f09af037-0641-4b8a-b5e8-ee746bada378")
 			(effects
 				(font
@@ -8343,28 +7806,8 @@
 				(justify right)
 			)
 		)
-		(pin "IOUTN" input
-			(at 145.8301 133.5052 270)
-			(uuid "7f580f31-c125-41c9-9291-d4f5d98176b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IOUTP" input
-			(at 148.3701 133.5052 270)
-			(uuid "eab9396b-4b53-4e82-8afe-b6047086d8c9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "VOUTN" input
-			(at 152.1801 133.5052 270)
+			(at 152.4 133.5052 270)
 			(uuid "e87de1d2-5b9f-4c46-85e8-9f11fbef593f")
 			(effects
 				(font
@@ -8374,7 +7817,7 @@
 			)
 		)
 		(pin "VOUTP" input
-			(at 154.7201 133.5052 270)
+			(at 154.94 133.5052 270)
 			(uuid "568fcf57-6ec9-43db-889b-8d10d2ced383")
 			(effects
 				(font
@@ -8447,26 +7890,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "IOUTN" input
-			(at 109.22 133.35 270)
-			(uuid "8b4c9a91-0e17-4f27-a24a-57dccd5a97f0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IOUTP" input
-			(at 111.76 133.35 270)
-			(uuid "29e23eee-8dcc-473e-a410-e6b216a3bf29")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "VOUTN" input
