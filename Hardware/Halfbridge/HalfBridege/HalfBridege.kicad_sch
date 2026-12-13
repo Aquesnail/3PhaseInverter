@@ -5102,7 +5102,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+15V"
+		(symbol "power:+12V"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -5127,7 +5127,7 @@
 					)
 				)
 			)
-			(property "Value" "+15V"
+			(property "Value" "+12V"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5159,7 +5159,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+15V\""
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5181,7 +5181,7 @@
 					)
 				)
 			)
-			(symbol "+15V_0_1"
+			(symbol "+12V_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -5219,7 +5219,7 @@
 					)
 				)
 			)
-			(symbol "+15V_1_1"
+			(symbol "+12V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -6404,12 +6404,6 @@
 		(uuid "d6f6e451-9d66-4dd1-a8f9-293031e28612")
 	)
 	(junction
-		(at 204.47 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d879c49c-5ff2-40fe-9efd-38217ca1eaec")
-	)
-	(junction
 		(at 40.64 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6486,12 +6480,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed284be9-a3e9-4038-9beb-d587fee63e35")
-	)
-	(junction
-		(at 204.47 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "edf58b3e-ca38-4baf-b4b1-2e1b46931afa")
 	)
 	(junction
 		(at 116.84 76.2)
@@ -7575,16 +7563,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 107.95) (xy 204.47 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86de7b03-576a-47cc-b3c2-8a9b28f8e56d")
-	)
-	(wire
-		(pts
 			(xy 119.38 179.07) (xy 116.84 179.07)
 		)
 		(stroke
@@ -8212,16 +8190,6 @@
 			(type default)
 		)
 		(uuid "d0c8d2bd-ecc7-487a-8e34-5bc3ed3ec943")
-	)
-	(wire
-		(pts
-			(xy 204.47 100.33) (xy 204.47 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1e7a7ba-ce96-4782-84b3-05e572ea8e77")
 	)
 	(wire
 		(pts
@@ -9032,7 +9000,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 102.87 97.79 270)
 		(mirror x)
 		(unit 1)
@@ -9054,7 +9022,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 110.49 97.536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9054,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 102.87 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9386,7 +9354,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "NC"
 			(at 236.22 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10676,7 +10644,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10R"
 			(at 146.05 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11089,7 +11057,7 @@
 				)
 			)
 		)
-		(property "Value" "US1M"
+		(property "Value" "US1MW"
 			(at 100.33 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11921,7 +11889,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "NC"
 			(at 227.33 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12063,7 +12031,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 124.46 76.2 270)
 		(unit 1)
 		(body_style 1)
@@ -12084,7 +12052,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 122.174 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12116,7 +12084,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12140,7 +12108,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 96.52 26.67 270)
 		(unit 1)
 		(body_style 1)
@@ -12161,7 +12129,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 98.044 22.606 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12193,7 +12161,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 96.52 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -13007,7 +12975,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 68.58 186.69 180)
 		(unit 1)
 		(body_style 1)
@@ -13028,7 +12996,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 64.77 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13060,7 +13028,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 68.58 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -13166,7 +13134,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 68.58 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -13187,7 +13155,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 72.39 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13219,7 +13187,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 68.58 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -13263,7 +13231,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "NC"
 			(at 53.34 75.692 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13424,7 +13392,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10R"
 			(at 146.05 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13492,7 +13460,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a4b46332-ef55-41d7-886c-13e014b28a89")
 		(property "Reference" "#PWR06"
 			(at 12.7 31.75 0)
@@ -13506,7 +13473,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 15.24 31.7499 90)
+			(at 23.876 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13582,7 +13549,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10R"
 			(at 146.304 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13894,7 +13861,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1nF"
 			(at 41.656 81.534 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14068,7 +14035,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10R"
 			(at 146.304 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14713,7 +14680,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "NC"
 			(at 229.87 81.788 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15186,7 +15153,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "NC"
 			(at 238.76 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15254,7 +15221,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e5436895-c409-402f-a3b3-24c312c3165e")
 		(property "Reference" "#PWR05"
 			(at 12.7 36.83 0)
@@ -15268,7 +15234,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 15.24 36.8299 90)
+			(at 23.876 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15402,7 +15368,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
+		(lib_id "power:+12V")
 		(at 92.71 52.07 90)
 		(unit 1)
 		(body_style 1)
@@ -15423,7 +15389,7 @@
 				)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+12V"
 			(at 94.234 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15455,7 +15421,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
