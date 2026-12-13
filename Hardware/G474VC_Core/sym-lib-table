@@ -4,4 +4,5 @@
 	(lib (name "3phase_inverter") (type "KiCad") (uri "${KIPRJMOD}/libs/project/3phase_inverter.kicad_sym") (options "") (descr "按 CubeMX 配置生成的 STM32 符号（ioc2kicad 生成，勿手改）"))
 	(lib (name "discrete") (type "KiCad") (uri "${KIPRJMOD}/libs/project/discrete.kicad_sym") (options "") (descr "project local parts (hand maintained)"))
 
+  (lib (name "JLCImport")(type "KiCad")(uri "${KIPRJMOD}/JLCImport.kicad_sym")(options "")(descr ""))
 )

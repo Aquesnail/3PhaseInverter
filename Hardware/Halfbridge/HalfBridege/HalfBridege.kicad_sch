@@ -7343,7 +7343,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 91.44) (xy 196.85 91.44)
+			(xy 196.85 91.44) (xy 212.09 91.44)
 		)
 		(stroke
 			(width 0)
@@ -7863,16 +7863,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 116.84) (xy 204.47 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a81330af-20f6-489e-aa45-f2b65c57b8bc")
-	)
-	(wire
-		(pts
 			(xy 19.05 31.75) (xy 24.13 31.75)
 		)
 		(stroke
@@ -7880,16 +7870,6 @@
 			(type default)
 		)
 		(uuid "a8abea5b-68b5-4762-a479-617731039b90")
-	)
-	(wire
-		(pts
-			(xy 212.09 91.44) (xy 204.47 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9c4b476-5244-41f4-afcb-799b48c7e1b6")
 	)
 	(wire
 		(pts
@@ -8063,7 +8043,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 116.84) (xy 196.85 116.84)
+			(xy 196.85 116.84) (xy 212.09 116.84)
 		)
 		(stroke
 			(width 0)
@@ -9100,7 +9080,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "10uF"
 			(at 110.49 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9529,7 +9509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PCBEdge:BUS_PCIexpress_x8"
+		(property "Footprint" "JLCImport:BUS_PCIexpress_x8_PlatedSlot"
 			(at 96.52 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -12915,7 +12895,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "10uF"
 			(at 105.41 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12926,7 +12906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 106.68 27.94 0)
 			(hide yes)
 			(show_name no)

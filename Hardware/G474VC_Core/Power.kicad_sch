@@ -4950,7 +4950,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "140K"
+		(property "Value" "100K"
 			(at 44.45 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)

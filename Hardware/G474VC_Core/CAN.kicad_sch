@@ -1025,6 +1025,26 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 74.93) (xy 80.01 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a401c22-cfdb-45e8-b995-cac0751820ed")
+	)
+	(wire
+		(pts
+			(xy 80.01 85.09) (xy 80.01 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "325aa505-b286-45cd-8e53-20b38971c6eb")
+	)
+	(wire
+		(pts
 			(xy 172.72 93.98) (xy 191.77 93.98)
 		)
 		(stroke
@@ -1082,6 +1102,16 @@
 			(type default)
 		)
 		(uuid "77593bef-4c38-496b-8bef-3bc19ebd169e")
+	)
+	(wire
+		(pts
+			(xy 172.72 106.68) (xy 191.77 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85c2aeda-2426-49b8-8498-5e0f1d5be365")
 	)
 	(wire
 		(pts
@@ -1263,6 +1293,16 @@
 		)
 		(uuid "fc9a2429-df85-4600-92cf-9157b12b7acc")
 	)
+	(label "GND"
+		(at 80.01 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c6c8eb6-413d-47a9-b590-c2f6b29e4c0e")
+	)
 	(label "CAN_RX"
 		(at 111.76 86.36 0)
 		(effects
@@ -1373,6 +1413,16 @@
 		)
 		(uuid "6f6a18c9-b9fe-4707-b258-61b8a2d4b3ab")
 	)
+	(label "+3.3V"
+		(at 80.01 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70c0386d-6712-4706-b03a-ea6d7a5acba8")
+	)
 	(label "CANL"
 		(at 97.79 125.73 0)
 		(effects
@@ -1433,6 +1483,16 @@
 		)
 		(uuid "c7ee046c-3d86-4e9b-8ca1-f910d7056603")
 	)
+	(label "+3.3V"
+		(at 172.72 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1f3a6bb-dc95-4827-b6ae-4318c0930f52")
+	)
 	(label "GND"
 		(at 172.72 104.14 0)
 		(effects
@@ -1453,7 +1513,7 @@
 		)
 		(uuid "db49ffc6-9098-48b8-818a-2ad0d69e48db")
 	)
-	(label "+5V"
+	(label "+3.3V"
 		(at 156.21 86.36 180)
 		(effects
 			(font
@@ -1516,6 +1576,17 @@
 			(justify left)
 		)
 		(uuid "7035b460-7be6-440e-bcf2-59754c58f7e2")
+	)
+	(hierarchical_label "+3.3V"
+		(shape input)
+		(at 191.77 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7648169c-9bb1-490b-bba2-3deec660778c")
 	)
 	(hierarchical_label "CAN_STB"
 		(shape input)
@@ -2098,6 +2169,88 @@
 			(project "G474VC_Core"
 				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/b7e1c19d-e532-4223-8708-33970eeff9fa"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 80.01 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfe253a1-529b-46ad-9482-4258fe6040f7")
+		(property "Reference" "C124"
+			(at 83.82 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 83.82 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitors_SMD.pretty-master:C_0402_NoSilk"
+			(at 80.9752 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 80.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "507ab080-c853-4c96-963f-1de3c15f9200")
+		)
+		(pin "2"
+			(uuid "696725a6-190a-438a-863b-88c73793971e")
+		)
+		(instances
+			(project "G474VC_Core"
+				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/b7e1c19d-e532-4223-8708-33970eeff9fa"
+					(reference "C124")
 					(unit 1)
 				)
 			)

@@ -37,6 +37,10 @@
   (pad "2" smd roundrect (at -3.81 0) (size 1.6 5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "7e1b187a-3204-4e85-b6fd-f4d8e2d0e642"))
   (pad "4" smd roundrect (at 1.27 0) (size 1.6 5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "7e1b187a-3204-4e85-b6fd-f4d8e2d0e644"))
   (pad "6" smd roundrect (at 6.35 0) (size 1.6 5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "7e1b187a-3204-4e85-b6fd-f4d8e2d0e646"))
+  (pad "1" thru_hole circle (at -6.35 -1.7) (size 1.45 1.45) (drill 1) (layers "*.Cu" "*.Mask") (uuid "f167a4dc-3be8-4617-842d-21141f9610ac"))
+  (pad "2" thru_hole circle (at -3.81 -1.7) (size 1.45 1.45) (drill 1) (layers "*.Cu" "*.Mask") (uuid "c0ee6997-ef0c-42ff-82c0-1f21c240f9a5"))
+  (pad "4" thru_hole circle (at 1.27 -1.7) (size 1.45 1.45) (drill 1) (layers "*.Cu" "*.Mask") (uuid "6c2adb73-822f-4c6d-90da-7ba931717691"))
+  (pad "6" thru_hole circle (at 6.35 -1.7) (size 1.45 1.45) (drill 1) (layers "*.Cu" "*.Mask") (uuid "a0e361e0-92fe-4418-9586-7310ad8a2e9c"))
   (model "${KIPRJMOD}/JLCImport.3dshapes/B0512S-2WR3_C5369475.wrl"
     (offset (xyz 1.265 -2.95 0.2))
     (scale (xyz 1 1 1))
