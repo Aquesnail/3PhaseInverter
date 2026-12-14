@@ -15438,7 +15438,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM1N" input
+		(pin "PWM1P" input
 			(at 132.08 109.22 180)
 			(uuid "c688d39e-403a-4a60-920c-9c3ac93f851e")
 			(effects
@@ -15448,7 +15448,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM1P" input
+		(pin "PWM1N" input
 			(at 132.08 111.76 180)
 			(uuid "e7cfa219-1da8-4aea-abdb-8d003ce3f720")
 			(effects
@@ -15458,7 +15458,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM2N" input
+		(pin "PWM2P" input
 			(at 132.08 114.3 180)
 			(uuid "4516b65f-b34e-49b9-9a68-aca56977b1a0")
 			(effects
@@ -15468,7 +15468,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM2P" input
+		(pin "PWM2N" input
 			(at 132.08 116.84 180)
 			(uuid "b2d27064-9035-4b7e-88cd-6e85c36f4f30")
 			(effects
@@ -15518,7 +15518,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM3N" input
+		(pin "PWM3P" input
 			(at 132.08 119.38 180)
 			(uuid "6e0f38d1-21e9-49c0-8a3a-c51482bf7fe6")
 			(effects
@@ -15528,7 +15528,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM3P" input
+		(pin "PWM3N" input
 			(at 132.08 121.92 180)
 			(uuid "d758d72d-c729-4431-b014-a7aa4c0e269f")
 			(effects

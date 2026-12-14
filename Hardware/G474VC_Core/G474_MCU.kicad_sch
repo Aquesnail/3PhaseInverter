@@ -5,7 +5,7 @@
 	(uuid "7ccb092f-876e-4ce8-92d5-9e9408f7b173")
 	(paper "A4")
 	(lib_symbols
-		(symbol "3phase_inverter:STM32G474VCTx_Software"
+		(symbol "3phase_inverter:STM32G474VETx_Software"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -22,7 +22,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "STM32G474VCTx_Software"
+			(property "Value" "STM32G474VET6"
 				(at 10.16 73.66 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -45,7 +45,7 @@
 					(justify right)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474vc.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474ve.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -56,7 +56,7 @@
 					)
 				)
 			)
-			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 256KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 86 GPIO, LQFP100"
+			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 86 GPIO, LQFP100"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -111,7 +111,7 @@
 					)
 				)
 			)
-			(property "CubeMX_Device" "STM32G474VCTx / LQFP100"
+			(property "CubeMX_Device" "STM32G474VETx / LQFP100"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -166,7 +166,7 @@
 					)
 				)
 			)
-			(symbol "STM32G474VCTx_Software_0_1"
+			(symbol "STM32G474VETx_Software_0_1"
 				(rectangle
 					(start -34.29 -69.85)
 					(end 30.48 72.39)
@@ -179,7 +179,7 @@
 					)
 				)
 			)
-			(symbol "STM32G474VCTx_Software_1_1"
+			(symbol "STM32G474VETx_Software_1_1"
 				(pin output line
 					(at -39.37 33.02 0)
 					(length 5.08)
@@ -3295,146 +3295,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -4063,12 +3923,6 @@
 		(uuid "5cfea27f-6b02-455f-a3ed-0bc959e3e217")
 	)
 	(junction
-		(at 22.86 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "640b4cad-a55c-429e-84e2-88f8d313d2fa")
-	)
-	(junction
 		(at 241.3 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4085,6 +3939,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e47077f-b270-43a4-a307-c0d5a36f152a")
+	)
+	(junction
+		(at 22.86 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fedbd9b-7629-4de5-a1db-cc1bb4d65262")
 	)
 	(junction
 		(at 160.02 121.92)
@@ -4696,7 +4556,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 105.41) (xy 166.37 105.41)
+			(xy 154.94 105.41) (xy 179.07 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4726,7 +4586,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 110.49) (xy 166.37 110.49)
+			(xy 160.02 110.49) (xy 179.07 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4816,16 +4676,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 105.41) (xy 173.99 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f856a7f-92e0-4f1d-8615-0c7735f9408c")
-	)
-	(wire
-		(pts
 			(xy 199.39 162.56) (xy 199.39 166.37)
 		)
 		(stroke
@@ -4856,7 +4706,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 113.03) (xy 166.37 113.03)
+			(xy 162.56 113.03) (xy 179.07 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4913,16 +4763,6 @@
 			(type default)
 		)
 		(uuid "4e61d18d-b159-4bc0-8259-f2537f29c215")
-	)
-	(wire
-		(pts
-			(xy 179.07 113.03) (xy 173.99 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e870f6c-b8a5-4f26-8e6a-14b1778a48c6")
 	)
 	(wire
 		(pts
@@ -5306,7 +5146,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 107.95) (xy 166.37 107.95)
+			(xy 157.48 107.95) (xy 179.07 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5496,16 +5336,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 110.49) (xy 173.99 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98654bab-78f8-4bbd-965f-a92722c3f64b")
-	)
-	(wire
-		(pts
 			(xy 241.3 111.76) (xy 248.92 111.76)
 		)
 		(stroke
@@ -5586,7 +5416,7 @@
 	)
 	(wire
 		(pts
-			(xy 8.89 43.18) (xy 15.24 43.18)
+			(xy 8.89 43.18) (xy 22.86 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6256,16 +6086,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 107.95) (xy 173.99 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1a674f0-1800-4f9f-b686-c4d42379871c")
-	)
-	(wire
-		(pts
 			(xy 153.67 105.41) (xy 154.94 105.41)
 		)
 		(stroke
@@ -6384,7 +6204,7 @@
 		)
 		(uuid "ff63ab78-491e-485f-a339-3d3928e4126d")
 	)
-	(label "PWM2N"
+	(label "PWM2P"
 		(at 118.11 152.4 0)
 		(effects
 			(font
@@ -6414,7 +6234,7 @@
 		)
 		(uuid "1082e9c9-3e36-4a96-814b-d39b6b866bbf")
 	)
-	(label "PWM1P"
+	(label "PWM1N"
 		(at 118.11 63.5 0)
 		(effects
 			(font
@@ -6444,7 +6264,7 @@
 		)
 		(uuid "1cacef33-72c0-46dd-b155-31bd8900b806")
 	)
-	(label "PWM3N"
+	(label "PWM3P"
 		(at 118.11 147.32 0)
 		(effects
 			(font
@@ -6584,7 +6404,7 @@
 		)
 		(uuid "7b5a05fb-e63a-4bde-8f12-87dbc146b116")
 	)
-	(label "PWM1N"
+	(label "PWM1P"
 		(at 118.11 66.04 0)
 		(effects
 			(font
@@ -6684,7 +6504,7 @@
 		)
 		(uuid "9b5746f1-f0a6-4967-b45d-a80679fccbe7")
 	)
-	(label "PWM3P"
+	(label "PWM3N"
 		(at 118.11 144.78 0)
 		(effects
 			(font
@@ -6754,7 +6574,7 @@
 		)
 		(uuid "c99165c2-6109-4cc2-a5ec-5fa89566fc9e")
 	)
-	(label "PWM2P"
+	(label "PWM2N"
 		(at 118.11 149.86 0)
 		(effects
 			(font
@@ -9324,85 +9144,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 170.18 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c106f15-9a8a-4488-b1a3-4127e6faf564")
-		(property "Reference" "R27"
-			(at 165.608 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 175.006 104.394 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD.pretty-master:R_0402_NoSilk"
-			(at 170.18 107.188 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.18 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d3346b5-7b5f-44e4-83cf-dc8c5f46470e")
-		)
-		(pin "2"
-			(uuid "e568b049-44ef-4199-819b-d85f3cfcbef8")
-		)
-		(instances
-			(project "G474VC_Core"
-				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
-					(reference "R27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 248.92 166.37 90)
 		(unit 1)
@@ -10503,86 +10244,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 170.18 113.03 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "529650e9-970b-4e42-b9ea-7b68386a4c7f")
-		(property "Reference" "R30"
-			(at 174.752 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 165.354 112.014 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD.pretty-master:R_0402_NoSilk"
-			(at 170.18 114.808 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.18 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6811f99f-d970-4fdf-a67f-cf7b18776a05")
-		)
-		(pin "2"
-			(uuid "8e694c78-3929-460a-ad11-863149a2d52e")
-		)
-		(instances
-			(project "G474VC_Core"
-				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 245.11 86.36 270)
 		(unit 1)
@@ -10823,7 +10484,7 @@
 		)
 	)
 	(symbol
-		(lib_id "3phase_inverter:STM32G474VCTx_Software")
+		(lib_id "3phase_inverter:STM32G474VETx_Software")
 		(at 80.01 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -10845,7 +10506,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32G474VCTx_Software"
+		(property "Value" "STM32G474VET6"
 			(at 84.6933 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10868,7 +10529,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474vc.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474ve.pdf"
 			(at 80.01 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10879,7 +10540,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 256KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 86 GPIO, LQFP100"
+		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 86 GPIO, LQFP100"
 			(at 80.01 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10934,7 +10595,7 @@
 				)
 			)
 		)
-		(property "CubeMX_Device" "STM32G474VCTx / LQFP100"
+		(property "CubeMX_Device" "STM32G474VETx / LQFP100"
 			(at 80.01 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -12138,85 +11799,6 @@
 			(project "G474VC_Core"
 				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
 					(reference "#PWR053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 19.05 43.18 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69e511db-60c8-4a2c-92b7-84b3084d1056")
-		(property "Reference" "R14"
-			(at 19.05 41.148 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 18.542 45.466 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitors_SMD.pretty-master:C_0402_NoSilk"
-			(at 19.05 41.402 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 19.05 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 19.05 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9a59566-9942-4561-aa2e-502246f996dd")
-		)
-		(pin "2"
-			(uuid "32fe151b-e83c-4f78-bdd5-6b190d71d2ba")
-		)
-		(instances
-			(project "G474VC_Core"
-				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15447,85 +15029,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 170.18 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d45ccf3a-721e-4905-9855-2b4172f5e6d2")
-		(property "Reference" "R29"
-			(at 165.608 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 175.006 109.474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD.pretty-master:R_0402_NoSilk"
-			(at 170.18 112.268 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.18 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c26ef6b2-fd6e-4b8f-b4fc-387d5cd278c8")
-		)
-		(pin "2"
-			(uuid "56e7bbc8-0f2a-4bd9-b03a-234ed098793c")
-		)
-		(instances
-			(project "G474VC_Core"
-				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 248.92 123.19 90)
 		(unit 1)
@@ -16549,85 +16052,6 @@
 			(project "G474VC_Core"
 				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
 					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 170.18 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fae68bc3-5a75-4cc4-9797-42ef8d7d37ba")
-		(property "Reference" "R28"
-			(at 165.608 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 175.006 106.934 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD.pretty-master:R_0402_NoSilk"
-			(at 170.18 109.728 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.18 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04adf4f8-ed2a-413e-91ad-c48ea14ee61f")
-		)
-		(pin "2"
-			(uuid "c6c1cbde-b68a-471e-b3aa-0c7c2c0cc971")
-		)
-		(instances
-			(project "G474VC_Core"
-				(path "/3ec4fab6-e47e-43dc-9048-966accbcf8f8/8d64e2c8-bc00-4dbc-b1db-91aca668bafc"
-					(reference "R28")
 					(unit 1)
 				)
 			)
