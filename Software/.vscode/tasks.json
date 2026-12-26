@@ -4,11 +4,11 @@
         {
             "label": "CMake: Configure (Debug)",
             "type": "shell",
-            "command": "cmake -B build/Debug -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_TOOLCHAIN_FILE=cmake/gcc-arm-none-eabi.cmake",
+            "command": "cmake --preset Debug",
             "options": {
                 "cwd": "${workspaceFolder}",
                 "env": {
-                    "PATH": "D:/environment/cmake/bin;D:/environment/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;D:/environment/ninja-win;${env:PATH}"
+                    "PATH": "D:/Program Files/Cmake3.31.6/bin;G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;G:/Environment/Ninja/ninja-win;G:/Environment/JLink_V956;G:/Environment/OpenOCD/openocd-v0.12.0-i686-w64-mingw32/bin;${env:PATH}"
                 }
             },
             "group": { "kind": "build", "isDefault": false },
@@ -17,11 +17,11 @@
         {
             "label": "CMake: Build (Debug)",
             "type": "shell",
-            "command": "cmake --build build/Debug",
+            "command": "cmake --build --preset Debug",
             "options": {
                 "cwd": "${workspaceFolder}",
                 "env": {
-                    "PATH": "D:/environment/cmake/bin;D:/environment/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;D:/environment/ninja-win;${env:PATH}"
+                    "PATH": "D:/Program Files/Cmake3.31.6/bin;G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;G:/Environment/Ninja/ninja-win;G:/Environment/JLink_V956;G:/Environment/OpenOCD/openocd-v0.12.0-i686-w64-mingw32/bin;${env:PATH}"
                 }
             },
             "group": { "kind": "build", "isDefault": true },
@@ -39,11 +39,47 @@
             }
         },
         {
-            "label": "Flash: J-Link (SWD)",
+            "label": "J-Link: Power On",
             "type": "shell",
-            "command": "D:/environment/JLink_V956/JLink.exe -NoGui 1 -CommandFile .vscode/flash.jlink",
+            "command": "G:/Environment/JLink_V956/JLink.exe -NoGui 1 -CommandFile .vscode/power_on.jlink",
             "options": {
                 "cwd": "${workspaceFolder}"
+            },
+            "presentation": { "reveal": "silent" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Debug: Build + Prewarm GDB",
+            "type": "process",
+            "command": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+            "args": ["--version"],
+            "dependsOn": ["J-Link: Power On", "CMake: Build (Debug)"],
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": { "reveal": "silent" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Flash: J-Link (SWD)",
+            "type": "shell",
+            "command": "G:/Environment/JLink_V956/JLink.exe -NoGui 1 -ExitOnError 1 -CommandFile .vscode/flash.jlink",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": "CMake: Build (Debug)",
+            "problemMatcher": []
+        },
+        {
+            "label": "Flash: OpenOCD (SWD)",
+            "type": "shell",
+            "command": "openocd -f interface/jlink.cfg -c \"transport select swd\" -f target/stm32g4x.cfg -c \"program build/Debug/G474_Software.elf verify reset exit\"",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "PATH": "G:/Environment/OpenOCD/openocd-v0.12.0-i686-w64-mingw32/bin;${env:PATH}"
+                }
             },
             "dependsOn": "CMake: Build (Debug)",
             "problemMatcher": []
@@ -61,7 +97,7 @@
             "options": {
                 "cwd": "${workspaceFolder}",
                 "env": {
-                    "PATH": "D:/environment/cmake/bin;${env:PATH}"
+                    "PATH": "D:/Program Files/Cmake3.31.6/bin;${env:PATH}"
                 }
             },
             "presentation": { "reveal": "silent" },
@@ -74,7 +110,7 @@
             "options": {
                 "cwd": "${workspaceFolder}",
                 "env": {
-                    "PATH": "D:/environment/cmake/bin;D:/environment/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;D:/environment/ninja-win;${env:PATH}"
+                    "PATH": "D:/Program Files/Cmake3.31.6/bin;G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin;G:/Environment/Ninja/ninja-win;${env:PATH}"
                 }
             },
             "problemMatcher": []

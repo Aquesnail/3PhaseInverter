@@ -86,6 +86,12 @@ volatile uint32_t g_main_loops = 0u;    /* main-loop heartbeat */
 volatile uint32_t g_adc12_raw[2] = {0u, 0u};  /* {ADC1,ADC2} of conv #1 / #2 */
 volatile uint16_t g_adc3_raw[2]  = {0u, 0u};  /* ADC3 conv #1 / #2           */
 
+/* Split-out of g_adc12_raw[0] (dual ADC Rank1) for easy watching:
+ *   g_adc1_pair1 : ADC1 CH6 differential = Pair1 (PC0/PC1, IN6+/IN7-)
+ *   g_adc2_pair2 : ADC2 CH8 differential = Pair2 (PC2/PC3, IN8+/IN9-) */
+volatile int16_t  g_adc1_pair1 = 0;
+volatile int16_t  g_adc2_pair2 = 0;
+
 static uint32_t s_buf12[2];            /* DMA target: 2 x 32-bit (CDR)  */
 static uint16_t s_buf3[2];             /* DMA target: 2 x 16-bit        */
 
@@ -136,7 +142,7 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
   {
     SLOW_PORT->BSRR = SLOW_PIN;                     /* PD7 high */
 
-    Dummy_Delay(g_slow_loops);
+   // Dummy_Delay(g_slow_loops);
 
     SLOW_PORT->BSRR = (uint32_t)SLOW_PIN << 16u;    /* PD7 low  */
     g_slow_count++;
@@ -150,12 +156,14 @@ void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc)
   {
     FAST_PORT->BSRR = FAST_PIN;                     /* PB5 high */
 
-    Dummy_Delay(g_fast_loops);
+    //Dummy_Delay(g_fast_loops);
 
     FAST_PORT->BSRR = (uint32_t)FAST_PIN << 16u;    /* PB5 low  */
 
     g_adc12_raw[0] = s_buf12[0];
     g_adc12_raw[1] = s_buf12[1];
+    g_adc1_pair1    = (int16_t)(s_buf12[0] & 0xFFFFu);  /* ADC1 Rank1: Pair1 */
+    g_adc2_pair2    = (int16_t)(s_buf12[0] >> 16);      /* ADC2 Rank1: Pair2 */
     g_adc3_raw[0]  = s_buf3[0];
     g_adc3_raw[1]  = s_buf3[1];
 

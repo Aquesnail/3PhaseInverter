@@ -8,17 +8,41 @@
             "cwd": "${workspaceFolder}",
             "executable": "${workspaceFolder}/build/Debug/G474_Software.elf",
             "servertype": "jlink",
-            "serverpath": "D:\\environment\\JLink_V956\\JLinkGDBServerCL.exe",
+            "serverpath": "G:\\Environment\\JLink_V956\\JLinkGDBServerCL.exe",
             "device": "STM32G474VE",
             "interface": "swd",
             "runToEntryPoint": "main",
             "svdFile": "${workspaceFolder}/STM32G474.svd",
-            "preLaunchTask": "CMake: Build (Debug)",
-            "armToolchainPath": "D:\\environment\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin",
-            "gdbPath": "D:\\environment\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gdb.exe",
+            "preLaunchTask": "Debug: Build + Prewarm GDB",
+            "armToolchainPath": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin",
+            "gdbPath": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gdb.exe",
+            "liveWatch": {
+                "enabled": false,
+                "samplesPerSecond": 1
+            },
+            "rttConfig": {
+                "enabled": false
+            }
+        },
+        {
+            "name": "Debug (OpenOCD + J-Link)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/G474_Software.elf",
+            "servertype": "openocd",
+            "serverpath": "G:\\Environment\\OpenOCD\\openocd-v0.12.0-i686-w64-mingw32\\bin\\openocd.exe",
+            "configFiles": [
+                ".vscode/openocd-jlink-swd.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "svdFile": "${workspaceFolder}/STM32G474.svd",
+            "preLaunchTask": "Debug: Build + Prewarm GDB",
+            "armToolchainPath": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin",
+            "gdbPath": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gdb.exe",
             "liveWatch": {
                 "enabled": true,
-                "samplesPerSecond": 4
+                "samplesPerSecond": 1
             },
             "rttConfig": {
                 "enabled": false

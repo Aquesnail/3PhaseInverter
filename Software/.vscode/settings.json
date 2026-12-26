@@ -1,17 +1,25 @@
 {
     "C_Cpp.intelliSenseEngine": "disabled",
-    "clangd.path": "D:\\environment\\clangd-windows-22.1.6\\clangd_22.1.6\\bin\\clangd.exe",
+    "clangd.path": "G:\\Environment\\clangd-windows-22.1.6\\clangd_22.1.6\\bin\\clangd.exe",
     "clangd.arguments": [
         "--background-index",
         "--clang-tidy",
         "--header-insertion=never",
         "--compile-commands-dir=build/Debug",
-        "--query-driver=D:\\environment\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-*"
+        "--query-driver=G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-*"
     ],
     "terminal.integrated.env.windows": {
-        "PATH": "D:\\environment\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin;D:\\environment\\ninja-win;${env:PATH}"
+        "PATH": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin;D:\\Program Files\\Cmake3.31.6\\bin;G:\\Environment\\Ninja\\ninja-win;G:\\Environment\\OpenOCD\\openocd-v0.12.0-i686-w64-mingw32\\bin;G:\\Environment\\JLink_V956;G:\\Environment\\LLVM_Embedding\\LLVM-ET-Arm-19.1.5-Windows-x86_64\\LLVM-ET-Arm-19.1.5-Windows-x86_64\\bin;G:\\Environment\\clangd-windows-22.1.6\\clangd_22.1.6\\bin;${env:PATH}"
     },
     "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "cmake.cmakePath": "D:/Program Files/Cmake3.31.6/bin/cmake.exe",
+    "cmake.useCMakePresets": "always",
+    "cmake.environment": {
+        "PATH": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin;D:\\Program Files\\Cmake3.31.6\\bin;G:\\Environment\\Ninja\\ninja-win;G:\\Environment\\OpenOCD\\openocd-v0.12.0-i686-w64-mingw32\\bin;G:\\Environment\\JLink_V956;${env:PATH}"
+    },
+    "cortex-debug.armToolchainPath": "G:\\Environment\\Arm_GNU\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin",
+    "cortex-debug.JLinkGDBServerPath": "G:\\Environment\\JLink_V956\\JLinkGDBServerCL.exe",
+    "cortex-debug.openocdPath": "G:\\Environment\\OpenOCD\\openocd-v0.12.0-i686-w64-mingw32\\bin\\openocd.exe",
     "tasks.statusBar": {
         "CubeMX: Configure + Refresh clangd": {
             "label": "$(sync) Re-index",

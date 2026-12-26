@@ -1,0 +1,24 @@
+
+
+GraphedExpression="g_adc1_pair1", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#e56a6f
+OpenDocument="stm32g4xx_hal_adc.c", FilePath="C:/Projects/3PhaseInverter/Software/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c", Line=3655
+OpenDocument="stm32g4xx_ll_adc.h", FilePath="C:/Projects/3PhaseInverter/Software/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_adc.h", Line=4674
+OpenDocument="main.c", FilePath="C:/Projects/3PhaseInverter/Software/Core/Src/main.c", Line=155
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=0, w=300, h=627, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshInterval=200
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=0, w=300, h=221, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, RefreshInterval=100
+OpenWindow="Functions", DockArea=LEFT, x=0, y=1, w=300, h=405, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=0, y=0, w=768, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=1, y=0, w=1151, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="500 ms / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="974;152", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="980;0", CodeGraphLegendShown=0, CodeGraphLegendPosition="986;0"
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Functions", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Address";"Size";"#Insts";"Source"], ColWidths=[864;77;49;61;194]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[82;105;224]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[26;26;26;26]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Refresh";"Expression";"Value";"Location"], ColWidths=[105;102;42;77]
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" g_adc1_pair1"], ColWidths=[100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[86;112;55;43;49;84;79;91;169]
+WatchedExpression="g_adc3_raw[0]", RefreshState=2, Window=Watched Data 1
+WatchedExpression="g_adc1_pair1", RefreshState=2, Window=Watched Data 1
+WatchedExpression="g_adc2_pair2", RefreshState=2, Window=Watched Data 1
