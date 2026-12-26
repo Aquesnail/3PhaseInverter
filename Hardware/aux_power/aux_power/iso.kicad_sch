@@ -1835,7 +1835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 49.53 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1935,7 +1935,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
