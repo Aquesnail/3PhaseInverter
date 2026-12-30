@@ -1,0 +1,4114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Projects\3PhaseInverter\Hardware\aux_power\aux_power\aux_power.kicad_sch</source>
+    <date>2026-12-30T17:35:14</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>aux_power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso_dcdc.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="11" name="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="12" name="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="13" name="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>iso.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03023fd7-00a3-4b28-897e-2ef6444d61cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ce3579a-7b5e-4826-97a5-fc04ebc07a42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46992011-1d01-4b50-8783-023df2f4efdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c046268-05e9-4ef4-91eb-be9e52b7012f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcef2777-e0bb-46f1-84b0-58f6f87fc915</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa8bf0e8-7554-415d-b6a4-7079e07a18fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>983d2100-82e6-4531-98b6-788c1b3e2bb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>acef0f1a-d64e-4c2d-bfda-8eb1a4666c5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fba26d32-cd6c-48af-ab0b-9957c99f9686</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08e54793-afbd-4542-861a-34738d8996fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50567d58-8362-4d45-bb21-44e8273dc03a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee659de1-e531-404a-bf13-fcb20c614107</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x02_Socket</value>
+      <footprint>Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Socket" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f404137-cada-4bca-a900-50e42dfaab9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecaba682-7089-4a06-ab1e-75976bbf5269</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J16">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>916fd619-3da7-4cd8-a25c-e46df559c591</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J17">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b29fafc-d123-43c7-8771-b1c6c9fccd2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J18">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0d4d99d-bcf1-4877-9fde-3903b8f524ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J19">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>565ed227-ca9e-48cf-9177-59145ce447ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J20">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b44e17e8-1690-4f47-bbb2-94ec659c7ba4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J21">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4f593ce-5cf8-47f1-8aba-e582d4924ade</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J25">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3d6cc33-1c2b-4c16-9c6a-73680b96d537</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J28">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8458ff0c-32cf-4dce-9f11-f14a2f6f5002</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J29">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5d54750-20e1-43a9-a88e-dcc8e14ea57c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J31">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40633bbc-740f-4c2e-b81a-8500c2449c21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J32">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3136cac3-f3cf-4731-883b-b164467631c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J34">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>795973ba-f3ee-43ec-9048-252abef66639</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J35">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99ac54ef-95c6-42a5-a6df-ccff753feef6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>4.7uH</value>
+      <footprint>Inductor_SMD:L_APV_APH0420</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_APV_APH0420</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c578ac9d-d02f-4f53-95c5-09bbdca29545</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d0fc8d5-7c8f-4d24-89c7-f309b157dd64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>110k 1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49dfef68-a4b6-45c8-ae8e-af6faf10c56c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>15k 1%</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e53dc83-a896-4af8-b56e-e409e1bda6d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>SN6505BDBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/sn6505b.pdf</datasheet>
+      <description>Low Noise, 1A, Transformer Drivers for Isolated Power Supplies, 420 kHz, SOT-23-6</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/sn6505b.pdf</field>
+        <field name="Description">Low Noise, 1A, Transformer Drivers for Isolated Power Supplies, 420 kHz, SOT-23-6</field>
+      </fields>
+      <libsource lib="Power_Management" part="SN6505BDBV" description="Low Noise, 1A, Transformer Drivers for Isolated Power Supplies, 420 kHz, SOT-23-6"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="Transformer Drivers"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59b0f86b-5995-42e7-97f1-0a07b5551b71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>SY8205FCC</value>
+      <footprint>Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm</footprint>
+      <datasheet>AN_SY8205</datasheet>
+      <description>5A, 30V Input Synchronous Step Down Regulator, 500kHz, SO8E</description>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm</field>
+        <field name="Datasheet">AN_SY8205</field>
+        <field name="Description">5A, 30V Input Synchronous Step Down Regulator, 500kHz, SO8E</field>
+      </fields>
+      <libsource lib="aux_power" part="SY8205FCC" description="5A, 30V Input Synchronous Step Down Regulator, 500kHz, SO8E"/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <property name="ki_keywords" value="SY8205 SY8205FCC buck step-down DC-DC regulator 5A 30V Silergy"/>
+      <property name="ki_fp_filters" value="SOIC*8*1EP*3.9x4.9mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9380260-ba7d-4e97-bb04-ca6da22a5112</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>~</value>
+      <footprint>JLCImport:PC40 Ring</footprint>
+      <fields>
+        <field name="Footprint">JLCImport:PC40 Ring</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JLCImport" part="PC40_Ring" description=""/>
+      <property name="Sheetname" value="aux_power"/>
+      <property name="Sheetfile" value="aux_power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c7a84b9-8849-43f2-9bcc-c2b72f96cc9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U17">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc/" tstamps="/0c13d57e-0854-4ced-a2aa-efc9b1f4f873/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U18">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc1"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc1/" tstamps="/2b211b31-9e8a-4e17-ad8f-2b85377e76b0/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U19">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc2"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc2/" tstamps="/b0b4b6ba-1062-40d0-990c-8cc8017b024e/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U20">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc3"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc3/" tstamps="/5cbc2158-6a45-4235-9d2a-7a285c3a3ff2/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U21">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc4"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc4/" tstamps="/8f39dafe-f936-4a9b-b882-d266ae50fe1c/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>72d9a658-ec60-44ef-ac6f-fb7a473081c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>abfdba78-1185-4577-8f26-2df759b63f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>252ed555-5718-4b4a-b7f9-3a50b01414f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>7973b748-4ad6-4fd5-a018-853a3557efd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW6">
+      <value>MSK12C02</value>
+      <footprint>JLCImport:MSK12C02</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</datasheet>
+      <description>MSK12C02 白柄1.5编带</description>
+      <fields>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+      </fields>
+      <libsource lib="JLCImport" part="MSK12C02" description="MSK12C02 白柄1.5编带"/>
+      <property name="LCSC" value="C431540"/>
+      <property name="Manufacturer" value="SHOU HAN(首韩)"/>
+      <property name="Manufacturer Part" value="MSK12C02"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C431540 MSK12C02 SHOU HAN(首韩) SW-TH_MSK12C02"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>f712ff49-0ce8-4655-b1f4-8366a6bb9367</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>B0505S-1WR3_C7465178</value>
+      <footprint>JLCImport:B0505S-1WR3_C7465178</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</datasheet>
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <fields>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+      </fields>
+      <libsource lib="JLCImport" part="B0505S-1WR3_C7465178" description="4.5V~5.5V 5V 200mA 1W"/>
+      <property name="LCSC" value="C7465178"/>
+      <property name="Manufacturer" value="EVISUN(易成)"/>
+      <property name="Manufacturer Part" value="B0505S-1WR3"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="B0505S-1WR3 C7465178 EVISUN(易成) PWRM-TH_B0505S-1WR3"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>16cedb82-7c7a-4ae8-8b3e-54e331eb2bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U22">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso_dcdc5"/>
+      <property name="Sheetfile" value="iso_dcdc.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso_dcdc5/" tstamps="/49d9ba9f-d8c2-4e89-af0e-f44ddf9cceb7/"/>
+      <tstamps>4e7a6962-fb6a-4044-8c5e-25a1d3bd0846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J23">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP5">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U37">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso4"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso4/" tstamps="/fba35ed2-c663-422b-82e6-faa1ade98432/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J24">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP6">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U24">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso5"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso5/" tstamps="/2fa0c87d-52ee-4207-96af-47253b3a244d/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J22">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP4">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U23">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso3"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso3/" tstamps="/03b73d8b-6aae-4a15-acab-496a96857ae0/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J30">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP8">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U26">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso7"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso7/" tstamps="/e5de9830-22c8-4217-ab77-7a9c4eb726d9/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J33">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP9">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U27">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso8"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso8/" tstamps="/cd0720fe-a75f-430a-9770-96072bb426c0/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>3511080b-cc04-4d94-8803-3594d334f1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>5f0d68ce-a11e-4c94-b5c2-9302afa2dcf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>94f23c07-ca8d-4cb3-aeba-768d7b80c0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>B5819W-TP</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>861fdbd8-e7d0-4ca9-a4b5-13bb650c3350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J36">
+      <value>Conn_01x03_Pin</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>578d770e-c367-413a-9755-521b61a87e08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP10">
+      <value>Jumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <description>Jumper, 2-pole, open</description>
+      <fields>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="Jumper_2_Open" description="Jumper, 2-pole, open"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="Jumper SPST"/>
+      <property name="ki_fp_filters" value="Jumper* TestPoint*2Pads* TestPoint*Bridge*"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>054a8aac-afdd-4a5a-8426-fbbf046b61b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U28">
+      <value>HT7533</value>
+      <footprint>JLCImport:HT7550-1_C347189</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</datasheet>
+      <description>5V 100mA 30V</description>
+      <fields>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+      </fields>
+      <libsource lib="JLCImport" part="HT7550-1_C347189" description="5V 100mA 30V"/>
+      <property name="LCSC" value="C347189"/>
+      <property name="Manufacturer" value="UMW(友台半导体)"/>
+      <property name="Manufacturer Part" value="HT7550-1"/>
+      <property name="Sheetname" value="iso9"/>
+      <property name="Sheetfile" value="iso.kicad_sch"/>
+      <property name="ki_keywords" value="C347189 HT7550-1 SOT-89_L4.5-W2.5-P1.50-LS4.2-BR UMW(友台半导体)"/>
+      <sheetpath names="/iso9/" tstamps="/f26ec713-fcea-42b3-984e-207f5d2b6c37/"/>
+      <tstamps>105ed4fa-c236-4fae-b058-d8a2b00368f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_01x02_Pin">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Socket">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x03_Pin">
+      <description>Generic connector, single row, 01x03, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCImport" part="B0505S-1WR3_C7465178">
+      <description>4.5V~5.5V 5V 200mA 1W</description>
+      <docs>https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">B0505S-1WR3_C7465178</field>
+        <field name="Footprint">JLCImport:B0505S-1WR3_C7465178</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf</field>
+        <field name="Description">4.5V~5.5V 5V 200mA 1W</field>
+        <field name="LCSC">C7465178</field>
+        <field name="Manufacturer">EVISUN(易成)</field>
+        <field name="Manufacturer Part">B0505S-1WR3</field>
+      </fields>
+      <pins>
+        <pin num="1" name="-Vin" type="unspecified"/>
+        <pin num="2" name="+Vin" type="unspecified"/>
+        <pin num="3" name="-Vout" type="unspecified"/>
+        <pin num="4" name="+Vout" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCImport" part="HT7550-1_C347189">
+      <description>5V 100mA 30V</description>
+      <docs>https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">HT7550-1_C347189</field>
+        <field name="Footprint">JLCImport:HT7550-1_C347189</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260813/18215A7A0D1E645481F8009D47DD7094.pdf</field>
+        <field name="Description">5V 100mA 30V</field>
+        <field name="LCSC">C347189</field>
+        <field name="Manufacturer">UMW(友台半导体)</field>
+        <field name="Manufacturer Part">HT7550-1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="unspecified"/>
+        <pin num="2" name="VIN" type="unspecified"/>
+        <pin num="3" name="VOUT" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCImport" part="MSK12C02">
+      <description>MSK12C02 白柄1.5编带</description>
+      <docs>https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">MSK12C02</field>
+        <field name="Footprint">JLCImport:MSK12C02</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20260709/0B6CA1F2CE6409C924A760E5E0AA1320.pdf</field>
+        <field name="Description">MSK12C02 白柄1.5编带</field>
+        <field name="LCSC">C431540</field>
+        <field name="Manufacturer">SHOU HAN(首韩)</field>
+        <field name="Manufacturer Part">MSK12C02</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="unspecified"/>
+        <pin num="2" name="2" type="unspecified"/>
+        <pin num="3" name="3" type="unspecified"/>
+        <pin num="4" name="4" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="JLCImport" part="PC40_Ring">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="Jumper" part="Jumper_2_Open">
+      <description>Jumper, 2-pole, open</description>
+      <footprints>
+        <fp>Jumper*</fp>
+        <fp>TestPoint*2Pads*</fp>
+        <fp>TestPoint*Bridge*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Jumper_2_Open</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Jumper, 2-pole, open</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power_Management" part="SN6505BDBV">
+      <description>Low Noise, 1A, Transformer Drivers for Isolated Power Supplies, 420 kHz, SOT-23-6</description>
+      <docs>http://www.ti.com/lit/ds/symlink/sn6505b.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN6505BDBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/sn6505b.pdf</field>
+        <field name="Description">Low Noise, 1A, Transformer Drivers for Isolated Power Supplies, 420 kHz, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="D1" type="open_collector"/>
+        <pin num="2" name="VCC" type="power_in"/>
+        <pin num="3" name="D2" type="open_collector"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="CLK" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="aux_power" part="SY8205FCC">
+      <description>5A, 30V Input Synchronous Step Down Regulator, 500kHz, SO8E</description>
+      <docs>AN_SY8205</docs>
+      <footprints>
+        <fp>SOIC*8*1EP*3.9x4.9mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SY8205FCC</field>
+        <field name="Footprint">Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm</field>
+        <field name="Datasheet">AN_SY8205</field>
+        <field name="Description">5A, 30V Input Synchronous Step Down Regulator, 500kHz, SO8E</field>
+      </fields>
+      <pins>
+        <pin num="1" name="BS" type="passive"/>
+        <pin num="2" name="LX" type="output"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="SS" type="passive"/>
+        <pin num="5" name="FB" type="input"/>
+        <pin num="6" name="VCC" type="power_out"/>
+        <pin num="7" name="VIN" type="power_in"/>
+        <pin num="8" name="VIN" type="power_in"/>
+        <pin num="9" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="JLCImport">
+      <uri>${KIPRJMOD}/JLCImport.kicad_sym</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym</uri>
+    </library>
+    <library logical="Power_Management">
+      <uri>${KICAD10_SYMBOL_DIR}/Power_Management.kicad_sym</uri>
+    </library>
+    <library logical="aux_power">
+      <uri>${KIPRJMOD}/aux_power.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+5V" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J25" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="SW5" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="SW6" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="U7" pin="2" pinfunction="VCC_2" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="EN_5" pintype="input"/>
+    </net>
+    <net code="2" name="+12V" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U8" pin="7" pinfunction="VIN_7" pintype="power_in"/>
+      <node ref="U8" pin="8" pinfunction="VIN_8" pintype="power_in"/>
+    </net>
+    <net code="3" name="/iso3/VOUT+" class="Default">
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="J16" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J17" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP4" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U23" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="4" name="/iso3/VOUT-" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="J16" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J17" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J22" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U23" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="5" name="/iso4/VOUT+" class="Default">
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="J18" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J19" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP5" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U37" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="6" name="/iso4/VOUT-" class="Default">
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="J18" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J19" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J23" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U37" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="7" name="/iso5/VOUT+" class="Default">
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="J20" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J21" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP6" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U24" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="8" name="/iso5/VOUT-" class="Default">
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="J20" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J21" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J24" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U24" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="9" name="/iso7/VOUT+" class="Default">
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="J28" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J29" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP8" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U26" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="10" name="/iso7/VOUT-" class="Default">
+      <node ref="C39" pin="1" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="J28" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J29" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J30" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U26" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="11" name="/iso8/VOUT+" class="Default">
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="J31" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J32" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP9" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U27" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="12" name="/iso8/VOUT-" class="Default">
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="J31" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J32" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J33" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U27" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="13" name="/iso9/VOUT+" class="Default">
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="J34" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J35" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="JP10" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U28" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="14" name="/iso9/VOUT-" class="Default">
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="J34" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J35" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J36" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U28" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="15" name="GND" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U2" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U3" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U4" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U5" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U6" pin="1" pinfunction="-Vin_1" pintype="unspecified"/>
+      <node ref="U7" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U7" pin="6" pinfunction="CLK_6" pintype="input"/>
+      <node ref="U8" pin="9" pinfunction="GND_9" pintype="power_in"/>
+    </net>
+    <net code="16" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J23" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(D1-K)" class="Default">
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP5" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U37" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="18" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J24" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(D2-K)" class="Default">
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U24" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="20" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J22" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(D3-K)" class="Default">
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP4" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U23" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="22" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J30" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J33" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J36" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J23" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(D8-A)" class="Default">
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J24" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(D9-A)" class="Default">
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J22" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D10-A)" class="Default">
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J30" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(D10-K)" class="Default">
+      <node ref="C39" pin="2" pintype="passive"/>
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP8" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U26" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="30" name="Net-(D11-A)" class="Default">
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J33" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D11-K)" class="Default">
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP9" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U27" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="32" name="Net-(D12-A)" class="Default">
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J36" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D12-K)" class="Default">
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="JP10" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U28" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="34" name="Net-(J2-Pin_1)" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U17" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="35" name="Net-(J2-Pin_2)" class="Default">
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+      <node ref="U17" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+    </net>
+    <net code="36" name="Net-(J5-Pin_1)" class="Default">
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U18" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="37" name="Net-(J5-Pin_2)" class="Default">
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U18" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U2" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+    </net>
+    <net code="38" name="Net-(J7-Pin_1)" class="Default">
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U19" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="39" name="Net-(J7-Pin_2)" class="Default">
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U19" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U3" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+    </net>
+    <net code="40" name="Net-(J10-Pin_1)" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U20" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="41" name="Net-(J10-Pin_2)" class="Default">
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U20" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U4" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+    </net>
+    <net code="42" name="Net-(J11-Pin_1)" class="Default">
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="J11" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U21" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="43" name="Net-(J11-Pin_2)" class="Default">
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U21" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U5" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+    </net>
+    <net code="44" name="Net-(J13-Pin_1)" class="Default">
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="J13" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J14" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U22" pin="3" pinfunction="VOUT_3" pintype="unspecified"/>
+    </net>
+    <net code="45" name="Net-(J13-Pin_2)" class="Default">
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U22" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U6" pin="3" pinfunction="-Vout_3" pintype="unspecified"/>
+    </net>
+    <net code="46" name="Net-(J25-Pin_1)" class="Default">
+      <node ref="J25" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="D2_3" pintype="open_collector"/>
+    </net>
+    <net code="47" name="Net-(J25-Pin_3)" class="Default">
+      <node ref="J25" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="D1_1" pintype="open_collector"/>
+    </net>
+    <net code="48" name="Net-(U1-+Vin)" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U1" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="49" name="Net-(U1-+Vout)" class="Default">
+      <node ref="U1" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+      <node ref="U17" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+    </net>
+    <net code="50" name="Net-(U2-+Vin)" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U2" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="51" name="Net-(U3-+Vin)" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U3" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="52" name="Net-(U4-+Vin)" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U4" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="53" name="Net-(U5-+Vin)" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="SW5" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U5" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="54" name="Net-(U6-+Vin)" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="SW6" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="U6" pin="2" pinfunction="+Vin_2" pintype="unspecified"/>
+    </net>
+    <net code="55" name="Net-(U8-BS)" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="BS_1" pintype="passive"/>
+    </net>
+    <net code="56" name="Net-(U8-EN)" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="57" name="Net-(U8-FB)" class="Default">
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="FB_5" pintype="input"/>
+    </net>
+    <net code="58" name="Net-(U8-LX)" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="LX_2" pintype="output"/>
+    </net>
+    <net code="59" name="Net-(U8-SS)" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="SS_4" pintype="passive"/>
+    </net>
+    <net code="60" name="Net-(U8-VCC)" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="U8" pin="6" pinfunction="VCC_6" pintype="power_out"/>
+    </net>
+    <net code="61" name="Net-(U18-VIN)" class="Default">
+      <node ref="U18" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+      <node ref="U2" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+    </net>
+    <net code="62" name="Net-(U19-VIN)" class="Default">
+      <node ref="U19" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+      <node ref="U3" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+    </net>
+    <net code="63" name="Net-(U20-VIN)" class="Default">
+      <node ref="U20" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+      <node ref="U4" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+    </net>
+    <net code="64" name="Net-(U21-VIN)" class="Default">
+      <node ref="U21" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+      <node ref="U5" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+    </net>
+    <net code="65" name="Net-(U22-VIN)" class="Default">
+      <node ref="U22" pin="2" pinfunction="VIN_2" pintype="unspecified"/>
+      <node ref="U6" pin="4" pinfunction="+Vout_4" pintype="unspecified"/>
+    </net>
+    <net code="66" name="unconnected-(SW1-Pad3)" class="Default">
+      <node ref="SW1" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(SW1-Pad4)" class="Default">
+      <node ref="SW1" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(SW2-Pad3)" class="Default">
+      <node ref="SW2" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(SW2-Pad4)" class="Default">
+      <node ref="SW2" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(SW3-Pad3)" class="Default">
+      <node ref="SW3" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(SW3-Pad4)" class="Default">
+      <node ref="SW3" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(SW4-Pad3)" class="Default">
+      <node ref="SW4" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(SW4-Pad4)" class="Default">
+      <node ref="SW4" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(SW5-Pad3)" class="Default">
+      <node ref="SW5" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(SW5-Pad4)" class="Default">
+      <node ref="SW5" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(SW6-Pad3)" class="Default">
+      <node ref="SW6" pin="3" pinfunction="3_3" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(SW6-Pad4)" class="Default">
+      <node ref="SW6" pin="4" pinfunction="4_4" pintype="unspecified+no_connect"/>
+    </net>
+  </nets>
+</export>

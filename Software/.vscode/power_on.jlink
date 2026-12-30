@@ -1,5 +1,2 @@
-// Enable J-Link 5V target supply (J-Link V9.3 Plus) before connect/debug/flash.
-// Used by the VS Code task "J-Link: Power On".
-power on
-sleep 500
+// J-Link power-on command removed: it hung on "Connecting to J-Link ...".
 exit

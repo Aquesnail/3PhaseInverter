@@ -2,8 +2,6 @@
 // Used by the VS Code task "Flash: J-Link (SWD)"
 // Manual use:
 //   G:\Environment\JLink_V956\JLink.exe -NoGui 1 -CommandFile .vscode/flash.jlink
-power on
-sleep 500
 device STM32G474VE
 si SWD
 speed 4000

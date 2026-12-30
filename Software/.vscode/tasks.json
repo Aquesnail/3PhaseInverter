@@ -39,21 +39,11 @@
             }
         },
         {
-            "label": "J-Link: Power On",
-            "type": "shell",
-            "command": "G:/Environment/JLink_V956/JLink.exe -NoGui 1 -CommandFile .vscode/power_on.jlink",
-            "options": {
-                "cwd": "${workspaceFolder}"
-            },
-            "presentation": { "reveal": "silent" },
-            "problemMatcher": []
-        },
-        {
             "label": "Debug: Build + Prewarm GDB",
             "type": "process",
             "command": "G:/Environment/Arm_GNU/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
             "args": ["--version"],
-            "dependsOn": ["J-Link: Power On", "CMake: Build (Debug)"],
+            "dependsOn": ["CMake: Build (Debug)"],
             "dependsOrder": "sequence",
             "options": {
                 "cwd": "${workspaceFolder}"

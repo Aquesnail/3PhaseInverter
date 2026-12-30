@@ -19,6 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "adc.h"
+#include "cordic.h"
 #include "dac.h"
 #include "dma.h"
 #include "fdcan.h"
@@ -30,7 +31,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "user_driver.h"
+#include "current.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -67,42 +69,14 @@
  * -------------------------------------------------------------------------- */
 #include "tim.h"                       /* htim1 */
 
-extern DMA_HandleTypeDef hdma_adc3;    /* defined in adc.c */
-
-#define FAST_PIN        GPIO_PIN_5     /* PB5: 50 kHz fast-loop window (PD7 cold joint) */
-#define FAST_PORT       GPIOB
-#define SLOW_PIN        GPIO_PIN_7     /* PD7: slow-loop window (not measured now)      */
+#define SLOW_PIN        GPIO_PIN_7     /* PD7: slow-loop window */
 #define SLOW_PORT       GPIOD
 
-/* dummy workload length, in loop iterations (~6 CPU cycles each at -O0).
- * Tune live from the debugger, no rebuild needed. */
-volatile uint32_t g_fast_loops = 150u;   /* 20 us slot  -> keep well below */
-volatile uint32_t g_slow_loops = 300u;
-
-volatile uint32_t g_fast_count = 0u;    /* 50 kHz ticks  */
-volatile uint32_t g_slow_count = 0u;    /* TIM1 ticks    */
+volatile uint32_t g_slow_count = 0u;    /* TIM1 ticks */
 volatile uint32_t g_main_loops = 0u;    /* main-loop heartbeat */
 
-volatile uint32_t g_adc12_raw[2] = {0u, 0u};  /* {ADC1,ADC2} of conv #1 / #2 */
-volatile uint16_t g_adc3_raw[2]  = {0u, 0u};  /* ADC3 conv #1 / #2           */
-
-/* Split-out of g_adc12_raw[0] (dual ADC Rank1) for easy watching:
- *   g_adc1_pair1 : ADC1 CH6 differential = Pair1 (PC0/PC1, IN6+/IN7-)
- *   g_adc2_pair2 : ADC2 CH8 differential = Pair2 (PC2/PC3, IN8+/IN9-) */
-volatile int16_t  g_adc1_pair1 = 0;
-volatile int16_t  g_adc2_pair2 = 0;
-
-static uint32_t s_buf12[2];            /* DMA target: 2 x 32-bit (CDR)  */
-static uint16_t s_buf3[2];             /* DMA target: 2 x 16-bit        */
-
-/* CubeMX currently has ADC "DMA Continuous Requests" = DISABLE for ADC1/ADC2/ADC3.
- * With DMACFG = 0 the hardware clears ADSTART at the end of every DMA transfer,
- * so the ADC converts one sequence and then stops. Until that option is enabled
- * in CubeMX, re-arm ADSTART once per tick (runtime workaround, no config change).
- * Set to 0 as soon as CubeMX enables DMAContinuousRequests. */
-#ifndef ADC_DMACFG_WORKAROUND
-#define ADC_DMACFG_WORKAROUND 0   /* CubeMX: DMAContinuousRequests = ENABLE now */
-#endif
+/* DMA targets for fast-loop ADC transfers are defined in Control/user_driver.c:
+ * g_dma_adc12_buf[2] (32-bit CDR words) and g_dma_adc3_buf[2] (16-bit). */
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -113,67 +87,20 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-/* Busy-wait used as a stand-in for the control computation.
- * Volatile counter => the compiler cannot remove it. */
-static void Dummy_Delay(uint32_t n)
-{
-  while (n-- > 0u)
-  {
-    __NOP();
-  }
-}
-
-/* ---- IRQ handlers: CubeMX IRQ-handler generation is disabled, so the vectors
- * we use are provided here explicitly. ---- */
-void DMA1_Channel2_IRQHandler(void)          /* ADC3 DMA done: 50 kHz tick */
-{
-  HAL_DMA_IRQHandler(&hdma_adc3);
-}
-
-void TIM1_UP_TIM16_IRQHandler(void)          /* TIM1 update: slow-loop tick */
+/* Slow-loop IRQ: TIM1 update. (Fast-loop 50 kHz IRQ is in Control/user_driver.c.) */
+void TIM1_UP_TIM16_IRQHandler(void)
 {
   HAL_TIM_IRQHandler(&htim1);
 }
 
-/* Slow loop: TIM1 update interrupt -> PB5 window + dummy workload */
+/* Slow loop: TIM1 update interrupt -> PD7 timing window */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 {
   if (htim->Instance == TIM1)
   {
     SLOW_PORT->BSRR = SLOW_PIN;                     /* PD7 high */
-
-   // Dummy_Delay(g_slow_loops);
-
-    SLOW_PORT->BSRR = (uint32_t)SLOW_PIN << 16u;    /* PD7 low  */
+    SLOW_PORT->BSRR = (uint32_t)SLOW_PIN << 16u;     /* PD7 low  */
     g_slow_count++;
-  }
-}
-
-/* Fast loop: one HRTIM trigger worth of samples -> PD7 window + dummy workload */
-void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc)
-{
-  if (hadc->Instance == ADC3)
-  {
-    FAST_PORT->BSRR = FAST_PIN;                     /* PB5 high */
-
-    //Dummy_Delay(g_fast_loops);
-
-    FAST_PORT->BSRR = (uint32_t)FAST_PIN << 16u;    /* PB5 low  */
-
-    g_adc12_raw[0] = s_buf12[0];
-    g_adc12_raw[1] = s_buf12[1];
-    g_adc1_pair1    = (int16_t)(s_buf12[0] & 0xFFFFu);  /* ADC1 Rank1: Pair1 */
-    g_adc2_pair2    = (int16_t)(s_buf12[0] >> 16);      /* ADC2 Rank1: Pair2 */
-    g_adc3_raw[0]  = s_buf3[0];
-    g_adc3_raw[1]  = s_buf3[1];
-
-    g_fast_count++;
-
-#if (ADC_DMACFG_WORKAROUND != 0)
-    /* re-arm both ADC sequences so the next HRTIM trigger converts again */
-    SET_BIT(ADC1->CR, ADC_CR_ADSTART);               /* ADC1 + ADC2 (dual)     */
-    SET_BIT(ADC3->CR, ADC_CR_ADSTART);               /* ADC3                   */
-#endif
   }
 }
 /* USER CODE END 0 */
@@ -221,16 +148,22 @@ int main(void)
   MX_DAC1_Init();
   MX_TIM2_Init();
   MX_I2C1_Init();
+  MX_CORDIC_Init();
   /* USER CODE BEGIN 2 */
-  /* ---- HRTIM: start the counters (ADC trigger comes from MASTER CMP1).
-   * The PWM outputs are started too, but with the current CubeMX settings they
-   * have no Set/Reset source, so they stay at their idle level (= no switching,
-   * safe while the power stage is not ready).                       ---- */
-  /* The HRTIM ADC trigger register (ADC1R) is double buffered: it only becomes
-   * active after an update event of its configured update source. With the
-   * current CubeMX settings no update event is generated (MISR.MUPD never sets),
-   * so the ADC trigger would never be armed. Force one software update here. */
-  if (HAL_HRTIM_SoftwareUpdate(&hhrtim1, HRTIM_TIMERUPDATE_MASTER) != HAL_OK)
+  /* Register the upper-layer current loop into the low-level DMA fast ISR
+   * BEFORE HRTIM counters / ADC conversions can trigger. */
+  user_driver_set_fast_handler(CurrentLoop_Step, NULL);
+
+  /* ---- HRTIM: preload initial symmetric CMP1/CMP2 (50% duty) for A/E/F before
+   * starting counters. CubeMX leaves CMP2 at reset value 0xFFEF (65519) which is
+   * larger than Period (54400), so we must overwrite CMP1/CMP2 first. ---- */
+  PWM_SetDuty_3Ph(PWM_SAFE_DUTY, PWM_SAFE_DUTY, PWM_SAFE_DUTY);
+
+  /* Force preload -> active transfer (Period + CMP1/2 + ADC trigger 1 are all
+   * double buffered and only become active after an update event). */
+  if (HAL_HRTIM_SoftwareUpdate(&hhrtim1, HRTIM_TIMERUPDATE_MASTER |
+                               HRTIM_TIMERUPDATE_A | HRTIM_TIMERUPDATE_E |
+                               HRTIM_TIMERUPDATE_F) != HAL_OK)
   {
     Error_Handler();
   }
@@ -248,6 +181,15 @@ int main(void)
   {
     Error_Handler();
   }
+
+  /* With deadtime insertion enabled, force Tx1 low once so Tx1/Tx2 start in a
+   * clean complementary state before the CMP1/CMP2 set/reset events run. */
+  (void)HAL_HRTIM_WaveformSetOutputLevel(&hhrtim1, HRTIM_TIMERINDEX_TIMER_A,
+                                         HRTIM_OUTPUT_TA1, 0u);
+  (void)HAL_HRTIM_WaveformSetOutputLevel(&hhrtim1, HRTIM_TIMERINDEX_TIMER_E,
+                                         HRTIM_OUTPUT_TE1, 0u);
+  (void)HAL_HRTIM_WaveformSetOutputLevel(&hhrtim1, HRTIM_TIMERINDEX_TIMER_F,
+                                         HRTIM_OUTPUT_TF1, 0u);
 
   /* ---- TIM1: slow-loop interrupt source.
    * Use HAL_TIM_Base_Start_IT() (sets DIER.UIE = update interrupt); the PWM
@@ -270,11 +212,11 @@ int main(void)
   {
     Error_Handler();
   }
-  if (HAL_ADCEx_MultiModeStart_DMA(&hadc1, s_buf12, 2u) != HAL_OK)   /* ADC1 + ADC2 */
+  if (HAL_ADCEx_MultiModeStart_DMA(&hadc1, g_dma_adc12_buf, 2u) != HAL_OK)   /* ADC1 + ADC2 */
   {
     Error_Handler();
   }
-  if (HAL_ADC_Start_DMA(&hadc3, (uint32_t *)s_buf3, 2u) != HAL_OK)   /* ADC3        */
+  if (HAL_ADC_Start_DMA(&hadc3, (uint32_t *)g_dma_adc3_buf, 2u) != HAL_OK)   /* ADC3        */
   {
     Error_Handler();
   }
